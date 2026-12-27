@@ -1,0 +1,31 @@
+{
+  "title": "Approvazione richiesta di acquisto",
+  "subtitle": "Esempio didattico, processo ipotetico con due ruoli e due esiti",
+  "width": 1500,
+  "height": 620,
+  "pools": [
+    {"id":"p","name":"Azienda","bounds":[24,105,1452,440],"lanes":[
+      {"id":"rich","name":"Richiedente","bounds":[64,105,1412,180]},
+      {"id":"resp","name":"Responsabile","bounds":[64,285,1412,260]}
+    ]}
+  ],
+  "nodes": [
+    {"id":"s","type":"start","label":"Necessità di acquisto","lane":"rich","bounds":[210,155,36,36],"label_box":[194,200,90,45]},
+    {"id":"t1","type":"task","label":"Compilare richiesta di acquisto","lane":"rich","bounds":[292,135,170,76]},
+    {"id":"t2","type":"task","label":"Valutare richiesta","lane":"resp","bounds":[510,320,178,70]},
+    {"id":"g","type":"xor","label":"Approvata?","lane":"resp","bounds":[760,327,56,56],"label_box":[730,288,116,32]},
+    {"id":"t3","type":"task","label":"Confermare approvazione","lane":"resp","bounds":[930,320,190,70]},
+    {"id":"t4","type":"task","label":"Comunicare rifiuto","lane":"resp","bounds":[930,430,190,70]},
+    {"id":"e1","type":"end","label":"Richiesta approvata","lane":"resp","bounds":[1300,335,40,40],"label_box":[1250,382,140,38]},
+    {"id":"e2","type":"end","label":"Richiesta respinta","lane":"resp","bounds":[1300,445,40,40],"label_box":[1250,492,140,38]}
+  ],
+  "edges": [
+    {"id":"f1","type":"sequence","source":"s","target":"t1","points":[[246,173],[292,173]]},
+    {"id":"f2","type":"sequence","source":"t1","target":"t2","points":[[462,173],[490,173],[490,355],[510,355]]},
+    {"id":"f3","type":"sequence","source":"t2","target":"g","points":[[688,355],[760,355]]},
+    {"id":"f4","type":"sequence","source":"g","target":"t3","points":[[816,355],[930,355]],"label":"Sì","label_box":[835,327,65,21]},
+    {"id":"f5","type":"sequence","source":"g","target":"t4","points":[[788,383],[788,465],[930,465]],"label":"No","label_box":[815,435,75,22]},
+    {"id":"f6","type":"sequence","source":"t3","target":"e1","points":[[1120,355],[1300,355]]},
+    {"id":"f7","type":"sequence","source":"t4","target":"e2","points":[[1120,465],[1300,465]]}
+  ]
+}
