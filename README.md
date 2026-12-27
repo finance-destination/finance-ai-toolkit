@@ -11,6 +11,7 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 | Risorsa | Stato |
 |---|---|
 | [Analisi scostamenti Budget vs Actual](skills/analisi-scostamenti/SKILL.md) | Prototipo da validare |
+| [BPMN Process Studio](skills/bpmn-process-studio/SKILL.md) | Pubblicata, test di portabilità da eseguire |
 | Analisi di bilancio e riclassificazione | Pianificata |
 | Cash flow forecast a 13 settimane | Pianificata |
 | Marginalità e reporting direzionale | Pianificata |
