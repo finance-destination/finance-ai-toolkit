@@ -1,0 +1,25 @@
+{
+  "title":"Ricezione e conferma di un ordine",
+  "subtitle":"Esempio didattico: scambio messaggi tra due partecipanti",
+  "width":1200,
+  "height":560,
+  "pools":[
+    {"id":"cliente","name":"Cliente (black box)","bounds":[24,95,1152,58],"black_box":true,"lanes":[]},
+    {"id":"azienda","name":"Azienda","bounds":[24,210,1152,255],"lanes":[
+      {"id":"commerciale","name":"Commerciale","bounds":[64,210,1112,255]}
+    ]}
+  ],
+  "nodes":[
+    {"id":"start","type":"start","marker":"message_catch","label":"Ordine ricevuto","lane":"commerciale","bounds":[280,250,40,40],"label_box":[250,300,100,42]},
+    {"id":"task","type":"task","label":"Registrare ordine","lane":"commerciale","bounds":[440,235,180,70]},
+    {"id":"end","type":"end","marker":"message_throw","label":"Conferma inviata","lane":"commerciale","bounds":[850,250,40,40],"label_box":[800,300,140,38]},
+    {"id":"data","type":"data","label":"Ordine registrato","lane":"commerciale","bounds":[510,365,40,46],"label_box":[565,368,130,38]}
+  ],
+  "edges":[
+    {"id":"m1","type":"message","source":"cliente","target":"start","points":[[300,153],[300,250]],"label":"Ordine","label_box":[320,166,110,24]},
+    {"id":"s1","type":"sequence","source":"start","target":"task","points":[[320,270],[440,270]]},
+    {"id":"s2","type":"sequence","source":"task","target":"end","points":[[620,270],[850,270]]},
+    {"id":"m2","type":"message","source":"end","target":"cliente","points":[[870,250],[870,153]],"label":"Conferma","label_box":[887,166,110,24]},
+    {"id":"d1","type":"data","source":"task","target":"data","points":[[530,305],[530,365]]}
+  ]
+}
