@@ -1,3 +1,5 @@
+<p align="center"><img src="branding/github/copertina.svg" alt="Finance Destination: AI per il Finance" width="100%"></p>
+
 # Finance Destination
 
 L'intelligenza artificiale al servizio della funzione Finance delle PMI italiane.
@@ -31,3 +33,7 @@ Leggi [CONTRIBUTING.md](CONTRIBUTING.md). Il progetto è in fase iniziale.
 ## Licenza e indipendenza
 
 [MIT](LICENSE). Progetto indipendente, non affiliato a OpenAI o Anthropic.
+
+## Identità visiva
+
+Consulta il [Brand Kit v1.0](branding/README.md) per logo, palette e risorse GitHub e LinkedIn.
