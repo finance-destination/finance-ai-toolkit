@@ -1,0 +1,35 @@
+name: BPMN Process Studio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'skills/bpmn-process-studio/**'
+      - '.github/workflows/bpmn.yml'
+permissions:
+  contents: read
+jobs:
+  test-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test
+        working-directory: skills/bpmn-process-studio
+        run: python -m unittest discover -s tests -v
+      - name: Render examples
+        working-directory: skills/bpmn-process-studio
+        run: |
+          mkdir -p output
+          python scripts/render_bpmn.py examples/approvazione-acquisto.json --out output/approvazione-acquisto.svg --strict
+          python scripts/render_bpmn.py examples/collaborazione.json --out output/collaborazione.svg --strict
+      - name: Package
+        run: |
+          mkdir -p dist
+          cd skills
+          zip -r ../dist/bpmn-process-studio-v1.0.zip bpmn-process-studio -x '*/__pycache__/*' '*.pyc'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bpmn-process-studio-v1.0
+          path: dist/bpmn-process-studio-v1.0.zip
