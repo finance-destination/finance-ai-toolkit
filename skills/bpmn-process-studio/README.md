@@ -21,4 +21,8 @@ python scripts/render_bpmn.py examples/collaborazione.json --out collaborazione.
 
 [Pacchetto ZIP (artifact GitHub Actions)](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52186359453/artifacts/18005873012). Accesso GitHub richiesto; scadenza 27 marzo 2027. Estrarre lo ZIP esterno per ottenere il pacchetto della skill. Include i due SVG generati.
 
-[Test e log](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52186359453): 2 test unittest superati (3 scenari), due rendering strict senza errori o warning. Verifica visiva e test nativi ChatGPT/Claude non eseguiti. Artifact temporaneo, non GitHub Release ufficiale.
+[Test e log](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52186359453): 2 test unittest superati (3 scenari), due rendering strict senza errori o warning. Verifica visiva dei due esempi completata; test nativi ChatGPT/Claude non eseguiti. Artifact temporaneo, non GitHub Release ufficiale.
+
+## Accettazione
+
+[Validazione grafica](VALIDAZIONE-GRAFICA.md) | [Protocollo test piattaforme](PROTOCOLLO-TEST-PIATTAFORME.md)
