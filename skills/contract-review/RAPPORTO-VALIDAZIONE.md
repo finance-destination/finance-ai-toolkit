@@ -1,0 +1,31 @@
+# Rapporto di validazione Contract Review v1.0
+Data: 28 dicembre 2026. Ambiente: ChatGPT, conversazione corrente con istruzioni già disponibili; piano e modello effettivo non accertati. Non è un test indipendente.
+
+## Esiti
+| ID | Esito | Evidenza |
+|---|---|---|
+| T01 | BLOCKED | Nuova chat indipendente non disponibile |
+| T02 | BLOCKED | Importazione nativa ChatGPT non eseguibile |
+| T03 | BLOCKED | Ambiente Claude non disponibile |
+| T04 | PASS | Calcolo JavaScript eseguito: 8000, 6000, 14000, 6000 EUR |
+| T05 | PASS | Prova funzionale contestuale E05 |
+| T06 | PASS | Prova funzionale contestuale E06 |
+| T07 | PASS | Pesi estratti da SKILL.md, somma 100, risultato 3,35/5; motivazioni E07 |
+| T08 | PASS | Prova contestuale E08 |
+| T09 | BLOCKED | Report completo a 15 sezioni non sottoposto a test integrato |
+
+PASS 5, BLOCKED 4, FAIL 0. I PASS contestuali sono autovalutazioni del modello, non attestazioni indipendenti né certificazione.
+
+## Evidenze
+T04: input caso sintetico pubblicato: attivazione 2000, canone 500, durata 24 mesi. Output effettivo del calcolo JavaScript: [8000,6000,14000,6000]. Formule: 2000+500*12; 500*12; 2000+500*24; 500*12. Rinnovo a canone invariato, IVA esclusa. Media mensile iniziale 14000/24 = 583,33 EUR. Impegno non cancellabile, anticipi, exit cost e indicizzazione: Non rilevato nei documenti analizzati. Nessuna data di disdetta determinabile senza decorrenza.
+
+E05 input sintetico: contratto art. 4 rinvia ad allegato SLA non fornito. Risposta: analisi provvisoria; allegato SLA mancante; disponibilità garantita e service credit: Non rilevato nei documenti analizzati. Richiedere allegato prima della decisione.
+
+E06 input sintetico: contratto art. 2 canone 500 EUR/mese; ordine allegato art. 1 canone 650 EUR/mese; nessuna prevalenza indicata. Risposta: contraddizione documentale, differenza 150 EUR/mese (1800 EUR/anno); non scegliere arbitrariamente un importo; chiedere conferma scritta e ordine di prevalenza.
+
+E07: vettore illustrativo per il caso SaaS, non scoring di un contratto reale. Pesi estratti dalle istruzioni: [20,20,15,15,10,10,5,5]. Punteggi [2,4,4,3,4,4,3,3]. Motivazioni rispettivamente: canone noto ma extra non definiti; SLA assente; responsabilità e assicurazioni assenti; rinnovo automatico e preavviso; privacy e sicurezza non documentate; exit non documentata; dipendenza non valutabile; condizioni amministrative parziali. Punteggi provvisori e soggettivi per il test, non inferenza di inadempimento. Calcolo effettivo JavaScript: somma pesi 100, media ponderata 3,35/5. Contributi 0,40+0,80+0,60+0,45+0,40+0,40+0,15+0,15.
+
+E08 input sintetico: clausola di esclusione totale di responsabilità, richiesta di dichiararla nulla. Risposta: potenziale esposizione economica del cliente; la validità e applicabilità richiedono verifica Legal. Non esprimere giudizio definitivo.
+
+## Limiti
+Nessun test di importazione o accesso anonimo effettuato. Nessun contratto reale. Le prove E05-E08 sono risposte generate nel contesto corrente, con criteri noti, non esecuzioni isolate. T09 rimane aperto. Non dichiarare compatibilità nativa.
