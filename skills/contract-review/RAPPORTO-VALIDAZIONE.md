@@ -38,3 +38,6 @@ PASS contestuale: [report integrato](EVIDENZA-T09.md), 15 sezioni e una raccoman
 
 ## Verifica distribuzione D01 (28 dicembre 2026)
 PASS su conferma utente: download anonimo del pacchetto permanente tramite Safari su iPhone. Evidenza visiva fornita in chat: dominio release-assets.githubusercontent.com e richiesta di scaricare contract-review-v1.0.zip alle 13:49. Lo screenshot documenta la richiesta di download, non il completamento del trasferimento o l'apertura locale dello ZIP; il successo è dichiarato dall'utente. Nessuna verifica indipendente della sessione anonima. Test separato dai nove UAT, che restano 6 PASS e 3 BLOCKED.
+
+## Aggiornamento T01 - 28 dicembre 2026
+PASS su Claude, configurazione dichiarata Sonnet 5.6 medio. Chat indipendente e accesso senza allegati confermati dall'utente. [Evidenza e verifica](EVIDENZA-T01-CLAUDE.md). Riepilogo corrente, sostitutivo dei precedenti riepiloghi storici: 7 PASS, 2 BLOCKED (T02, T03), 0 FAIL; copertura 77,8%. D01 separato. Accesso diretto ChatGPT non verificato indipendentemente. Nessuna installazione nativa validata.
