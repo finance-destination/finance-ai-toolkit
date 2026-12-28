@@ -41,3 +41,6 @@ PASS su conferma utente: download anonimo del pacchetto permanente tramite Safar
 
 ## Aggiornamento T01 - 28 dicembre 2026
 PASS su Claude, configurazione dichiarata Sonnet 5.6 medio. Chat indipendente e accesso senza allegati confermati dall'utente. [Evidenza e verifica](EVIDENZA-T01-CLAUDE.md). Riepilogo corrente, sostitutivo dei precedenti riepiloghi storici: 7 PASS, 2 BLOCKED (T02, T03), 0 FAIL; copertura 77,8%. D01 separato. Accesso diretto ChatGPT non verificato indipendentemente. Nessuna installazione nativa validata.
+
+## Aggiornamento T01-CHATGPT - 28 dicembre 2026
+PASS su GPT-6.2 Immediato; chat indipendente e lettura diretta senza allegati confermate dall'utente. [Evidenza](EVIDENZA-T01-CHATGPT.md) | [Benchmark](BENCHMARK-CHATGPT-CLAUDE.md). Quality gate 10/10 con osservazioni, TCO corretto, scoring ricalcolato 4,10/5 contro 3,70/5 Claude. Il presente aggiornamento sostituisce lo stato precedente di accesso ChatGPT non verificato. Riepilogo corrente: 7 PASS, 2 BLOCKED (T02, T03), 0 FAIL; 77,8% dei nove UAT. D01 separato. Nessuna installazione nativa validata. Pacchetto release originale invariato.
