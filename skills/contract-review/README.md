@@ -2,7 +2,7 @@
 
 Finance Destination | Skill open source per la revisione gestionale dei contratti B2B.
 
-Stato: istruzioni originali pubblicate; test funzionali e installazione nativa da verificare. Non costituisce parere legale.
+Stato: istruzioni originali pubblicate; 5 test superati (inclusi test contestuali), 4 bloccati; installazione nativa da verificare. Non costituisce parere legale.
 
 ## 1. Utilizzo diretto in chat
 
@@ -29,6 +29,8 @@ Controllo documentale, TCO, scenari base/stress/exit, scoring ponderato, red fla
 
 ## Validazione
 
-[Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). Tutti i test sono da eseguire. Nessun pacchetto ZIP autonomo o release permanente pubblicati.
+[Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). [Rapporto di validazione](RAPPORTO-VALIDAZIONE.md): 5 PASS, 4 BLOCKED, 0 FAIL. Test contestuali non indipendenti.
+
+[Scarica ZIP v1.0](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355/artifacts/18050557504): artifact verificato, login GitHub richiesto, scadenza 28 marzo 2027. Estrarre lo ZIP esterno per ottenere il pacchetto interno. [Build riuscita](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355): calcoli, integrità ZIP e presenza SKILL.md verificati. Non è una release permanente.
 
 [Licenza MIT](../../LICENSE). Progetto indipendente da OpenAI e Anthropic.
