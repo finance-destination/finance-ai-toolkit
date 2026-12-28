@@ -1,8 +1,14 @@
-# Contract Review v1.0
+# Contract Review v1.0.0
 
 Finance Destination | Skill open source per la revisione gestionale dei contratti B2B.
 
 Stato: istruzioni originali pubblicate; 6 test superati (inclusi test contestuali), 3 bloccati; installazione nativa da verificare. Non costituisce parere legale.
+
+## Download permanente
+
+[**Scarica Contract Review v1.0.0 (ZIP)**](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip) | [Pagina della pre-release](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/contract-review-v1.0.0)
+
+Pacchetto pubblicato il 28 dicembre 2026 tramite GitHub Releases, senza scadenza programmata. Contiene la cartella contract-review con SKILL.md, documentazione, evidenze e licenza MIT. Non occorre estrarre un archivio esterno. Integrità verificata dal workflow; download anonimo e importazione nativa non ancora testati.
 
 ## 1. Utilizzo diretto in chat
 
@@ -17,11 +23,11 @@ Applica le istruzioni di Contract Review al contratto e agli allegati che ti for
 
 ## 2. Installazione ChatGPT
 
-Scarica [SKILL.md](SKILL.md) oppure [i sorgenti del repository](https://github.com/finance-destination/finance-ai-toolkit/archive/refs/heads/main.zip). Estrai skills/contract-review e prepara un archivio ZIP della cartella con SKILL.md. Se il tuo account supporta l'importazione di skill, usa il menu dedicato e il formato richiesto. In alternativa allega SKILL.md a una chat o progetto. Importazione nativa non verificata.
+Scarica il [pacchetto ZIP permanente](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip). Se il tuo account supporta l'importazione di skill, usa il menu dedicato e il formato richiesto. In alternativa allega [SKILL.md](SKILL.md) a una chat o progetto. Importazione nativa non verificata.
 
 ## 3. Installazione Claude
 
-Prepara lo ZIP della cartella contract-review contenente SKILL.md. Se la funzione skill personalizzate è disponibile, usa il menu di caricamento dedicato. Importazione non verificata. Non è un plugin nativo pubblicato in un catalogo.
+Scarica il [pacchetto ZIP permanente](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip), contenente la cartella contract-review con SKILL.md. Se la funzione skill personalizzate è disponibile, usa il menu di caricamento dedicato. Importazione non verificata. Non è un plugin nativo pubblicato in un catalogo.
 
 ## Metodo
 
@@ -31,6 +37,8 @@ Controllo documentale, TCO, scenari base/stress/exit, scoring ponderato, red fla
 
 [Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). [Rapporto di validazione](RAPPORTO-VALIDAZIONE.md): 6 PASS, 3 BLOCKED, 0 FAIL. Test contestuali non indipendenti.
 
-[Scarica ZIP v1.0](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355/artifacts/18050557504): artifact verificato, login GitHub richiesto, scadenza 28 marzo 2027. Estrarre lo ZIP esterno per ottenere il pacchetto interno. [Build riuscita](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355): calcoli, integrità ZIP e presenza SKILL.md verificati. Non è una release permanente. [Evidenza T09](EVIDENZA-T09.md).
+[Build di validazione matematica](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355) | [Esecuzione di pubblicazione riuscita](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52297701945) | [Evidenza T09](EVIDENZA-T09.md).
+
+La seconda esecuzione di pubblicazione ha restituito un errore di tag duplicato perché la pre-release esisteva già; non ha annullato la prima pubblicazione.
 
 [Licenza MIT](../../LICENSE). Progetto indipendente da OpenAI e Anthropic.
