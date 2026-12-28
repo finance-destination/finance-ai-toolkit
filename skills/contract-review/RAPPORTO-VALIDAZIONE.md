@@ -35,3 +35,6 @@ Nessun test di importazione o accesso anonimo effettuato. Nessun contratto reale
 
 ## Aggiornamento T09
 PASS contestuale: [report integrato](EVIDENZA-T09.md), 15 sezioni e una raccomandazione. Riepilogo aggiornato: 6 PASS, 3 BLOCKED, 0 FAIL. I precedenti esiti costituiscono lo storico. T01-T03 restano bloccati.
+
+## Verifica distribuzione D01 (28 dicembre 2026)
+PASS su conferma utente: download anonimo del pacchetto permanente tramite Safari su iPhone. Evidenza visiva fornita in chat: dominio release-assets.githubusercontent.com e richiesta di scaricare contract-review-v1.0.zip alle 13:49. Lo screenshot documenta la richiesta di download, non il completamento del trasferimento o l'apertura locale dello ZIP; il successo è dichiarato dall'utente. Nessuna verifica indipendente della sessione anonima. Test separato dai nove UAT, che restano 6 PASS e 3 BLOCKED.
