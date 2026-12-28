@@ -35,7 +35,7 @@ Controllo documentale, TCO, scenari base/stress/exit, scoring ponderato, red fla
 
 ## Validazione
 
-[Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). [Rapporto di validazione](RAPPORTO-VALIDAZIONE.md): 7 PASS, 2 BLOCKED, 0 FAIL. Test contestuali non indipendenti.
+[Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). [Rapporto di validazione](RAPPORTO-VALIDAZIONE.md): 7 PASS, 2 BLOCKED, 0 FAIL. Il riepilogo include prove contestuali e T01 indipendente su entrambe le piattaforme.
 
 [Build di validazione matematica](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355) | [Esecuzione di pubblicazione riuscita](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52297701945) | [Evidenza T09](EVIDENZA-T09.md).
 
@@ -45,4 +45,4 @@ La seconda esecuzione di pubblicazione ha restituito un errore di tag duplicato 
 
 ## Test indipendente tramite link
 
-T01 PASS su Claude (configurazione dichiarata: Sonnet 5.6 medio), 28 dicembre 2026. Lettura senza allegati e chat indipendente confermate dall'utente. [Evidenza e osservazioni](EVIDENZA-T01-CLAUDE.md). ChatGPT tramite link non ancora testato indipendentemente; installazioni native T02 e T03 ancora bloccate.
+T01 PASS su Claude (configurazione dichiarata: Sonnet 5.6 medio), 28 dicembre 2026. Lettura senza allegati e chat indipendente confermate dall'utente. [Evidenza e osservazioni](EVIDENZA-T01-CLAUDE.md). T01 PASS anche su ChatGPT GPT-6.2 Immediato, con chat indipendente e lettura senza allegati confermate dall'utente. [Evidenza ChatGPT](EVIDENZA-T01-CHATGPT.md) | [Benchmark comparativo](BENCHMARK-CHATGPT-CLAUDE.md). Installazioni native T02 e T03 ancora bloccate.
