@@ -29,3 +29,6 @@ E08 input sintetico: clausola di esclusione totale di responsabilità, richiesta
 
 ## Limiti
 Nessun test di importazione o accesso anonimo effettuato. Nessun contratto reale. Le prove E05-E08 sono risposte generate nel contesto corrente, con criteri noti, non esecuzioni isolate. T09 rimane aperto. Non dichiarare compatibilità nativa.
+
+## Evidenza CI e pacchetto
+[Run 52296698355](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355): completed/success, step Verify calculations and package e upload-artifact entrambi success. Artifact 18050557504, 7129 byte, non scaduto, digest SHA256 9dbc0d44ff2f99c6ee6f73b61a82f44305e81cde2904863f1b55617e05b16bf0. Il workflow verifica pesi, TCO, integrità ZIP e presenza SKILL.md. Non verifica importabilità nativa.
