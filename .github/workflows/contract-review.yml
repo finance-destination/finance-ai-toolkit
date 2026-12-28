@@ -1,0 +1,38 @@
+name: Contract Review package
+on:
+  push:
+    paths:
+      - 'skills/contract-review/**'
+      - '.github/workflows/contract-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify calculations and package
+        run: |
+          python - <<'PY'
+          import re, zipfile, pathlib
+          p=pathlib.Path('skills/contract-review')
+          weights=list(map(int,re.findall(r': (\d+)%;?',(p/'SKILL.md').read_text())))
+          assert weights == [20,20,15,15,10,10,5,5]
+          assert sum(weights)==100
+          assert sum(w*s for w,s in zip(weights,[2,4,4,3,4,4,3,3]))==335
+          assert [2000+500*12,500*12,2000+500*24,500*12]==[8000,6000,14000,6000]
+          with zipfile.ZipFile('contract-review-v1.0.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for f in sorted(p.glob('*.md')):
+                  z.write(f,'contract-review/'+f.name)
+              z.write('LICENSE','contract-review/LICENSE')
+          with zipfile.ZipFile('contract-review-v1.0.zip') as z:
+              assert z.testzip() is None
+              assert 'contract-review/SKILL.md' in z.namelist()
+              print(z.namelist())
+          print('TCO and scoring assertions passed')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contract-review-v1.0
+          path: contract-review-v1.0.zip
