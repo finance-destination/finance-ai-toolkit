@@ -2,7 +2,7 @@
 
 Finance Destination | Skill open source per la revisione gestionale dei contratti B2B.
 
-Stato: istruzioni originali pubblicate; 6 test superati (inclusi test contestuali), 3 bloccati; installazione nativa da verificare. Non costituisce parere legale.
+Stato: istruzioni originali pubblicate; 7 test superati (inclusi test contestuali), 2 bloccati; installazione nativa da verificare. Non costituisce parere legale.
 
 ## Download permanente
 
@@ -35,10 +35,14 @@ Controllo documentale, TCO, scenari base/stress/exit, scoring ponderato, red fla
 
 ## Validazione
 
-[Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). [Rapporto di validazione](RAPPORTO-VALIDAZIONE.md): 6 PASS, 3 BLOCKED, 0 FAIL. Test contestuali non indipendenti.
+[Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso sintetico](CASO-APPLICATIVO.md). [Rapporto di validazione](RAPPORTO-VALIDAZIONE.md): 7 PASS, 2 BLOCKED, 0 FAIL. Test contestuali non indipendenti.
 
 [Build di validazione matematica](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52296698355) | [Esecuzione di pubblicazione riuscita](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52297701945) | [Evidenza T09](EVIDENZA-T09.md).
 
 La seconda esecuzione di pubblicazione ha restituito un errore di tag duplicato perché la pre-release esisteva già; non ha annullato la prima pubblicazione.
 
 [Licenza MIT](../../LICENSE). Progetto indipendente da OpenAI e Anthropic.
+
+## Test indipendente tramite link
+
+T01 PASS su Claude (configurazione dichiarata: Sonnet 5.6 medio), 28 dicembre 2026. Lettura senza allegati e chat indipendente confermate dall'utente. [Evidenza e osservazioni](EVIDENZA-T01-CLAUDE.md). ChatGPT tramite link non ancora testato indipendentemente; installazioni native T02 e T03 ancora bloccate.
