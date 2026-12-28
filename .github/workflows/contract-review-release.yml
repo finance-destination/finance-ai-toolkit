@@ -1,0 +1,28 @@
+name: Publish Contract Review prerelease
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package and verify
+        run: |
+          python - <<'PY'
+          import pathlib,zipfile,re
+          p=pathlib.Path('skills/contract-review')
+          assert list(map(int,re.findall(r': (\d+)%;?',(p/'SKILL.md').read_text())))==[20,20,15,15,10,10,5,5]
+          assert len(re.findall(r'^## ',(p/'EVIDENZA-T09.md').read_text(),re.M))==15
+          with zipfile.ZipFile('contract-review-v1.0.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for f in sorted(p.glob('*.md')): z.write(f,'contract-review/'+f.name)
+              z.write('LICENSE','contract-review/LICENSE')
+          with zipfile.ZipFile('contract-review-v1.0.zip') as z:
+              assert z.testzip() is None
+              assert 'contract-review/SKILL.md' in z.namelist()
+          PY
+      - name: Publish prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create contract-review-v1.0.0 contract-review-v1.0.zip --target "$GITHUB_SHA" --title "Contract Review v1.0.0" --prerelease --notes "6 PASS (including contextual self-tests), 3 BLOCKED. Native installation not validated."
