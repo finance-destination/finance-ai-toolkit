@@ -8,7 +8,7 @@ Stato: istruzioni originali pubblicate; 6 test superati (inclusi test contestual
 
 [**Scarica Contract Review v1.0.0 (ZIP)**](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip) | [Pagina della pre-release](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/contract-review-v1.0.0)
 
-Pacchetto pubblicato il 28 dicembre 2026 tramite GitHub Releases, senza scadenza programmata. Contiene la cartella contract-review con SKILL.md, documentazione, evidenze e licenza MIT. Non occorre estrarre un archivio esterno. Integrità verificata dal workflow; download anonimo e importazione nativa non ancora testati.
+Pacchetto pubblicato il 28 dicembre 2026 tramite GitHub Releases, senza scadenza programmata. Contiene la cartella contract-review con SKILL.md, documentazione, evidenze e licenza MIT. Non occorre estrarre un archivio esterno. Integrità verificata dal workflow; download anonimo confermato dall'utente il 28 dicembre 2026 tramite Safari su iPhone; importazione nativa non ancora testata.
 
 ## 1. Utilizzo diretto in chat
 
