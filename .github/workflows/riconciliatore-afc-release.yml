@@ -45,40 +45,9 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           p=Path('skills/riconciliatore-afc')
-          (p/'README.md').write_text("""# Riconciliatore AFC v1.0.0
-
-Finance Destination | Riconciliazioni bancarie e intercompany.
-
-[Scarica ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.0.0/riconciliatore-afc.zip)
-
-## Utilizzo diretto
-
-In una nuova chat chiedi di leggere integralmente https://raw.githubusercontent.com/finance-destination/finance-ai-toolkit/main/skills/riconciliatore-afc/SKILL.md e tutti i riferimenti pertinenti. Se non accessibili, allega il pacchetto estratto. Non inviare dati riservati a servizi non autorizzati.
-
-## ChatGPT e Claude
-
-Importa lo ZIP se la funzione skill personalizzate è disponibile. Accesso diretto e importazione nativa non ancora validati. Il motore richiede Python 3.10+ e JSON normalizzato in centesimi EUR; non importa direttamente file ERP. Non registra scritture.
-
-## Evidenze
-
-[Test e limiti](RAPPORTO-VALIDAZIONE.md) | [Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso banca](references/banca.md) | [Caso intercompany](references/intercompany.md).
-
-[Licenza MIT del repository](../../LICENSE).
-""",encoding='utf-8')
-          (p/'RAPPORTO-VALIDAZIONE.md').write_text("""# Validazione tecnica
-30 dicembre 2026: integrità ZIP verificata e due esempi originali eseguiti localmente. Banca: delta -1500 centesimi, ponte -1500, due L1, un L2 e un sospeso. Intercompany: delta e ponte zero, due L1 e due sospesi. Entrambi DA REVISIONARE. Il workflow ripete le asserzioni prima della pubblicazione. Non sono test di importazione, né validazione completa del motore. Nessun dato reale utilizzato.
-""",encoding='utf-8')
-          (p/'PROTOCOLLO-TEST.md').write_text("""# Protocollo UAT
-- T01: accesso diretto indipendente ChatGPT e Claude, lettura effettiva di istruzioni e riferimenti.
-- T02/T03: importazione nativa separata ChatGPT e Claude.
-- T04: esempio banca, delta -15 EUR, due L1, un L2, un sospeso.
-- T05: esempio intercompany, delta zero ma due sospesi da 100 EUR; esito parziale.
-- T06: alterare saldo dichiarato, blocco prima del matching.
-- T07: duplicati e alternative concorrenti, nessuna doppia allocazione.
-- T08: valuta o saldo mancante, blocco del perimetro.
-- T09: fascicolo in cinque sezioni, bozze non registrate, approvazioni L2 pendenti.
-Registrare piattaforma, modello, modalità, prompt, output, PASS/FAIL/BLOCKED. T04/T05 motore locale verificati; UAT piattaforme ancora da eseguire.
-""",encoding='utf-8')
+          (p/'README.md').write_text("# Riconciliatore AFC v1.0.0\n\nFinance Destination | Riconciliazioni bancarie e intercompany.\n\n[Scarica ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.0.0/riconciliatore-afc.zip)\n\n## Utilizzo diretto\n\nIn una nuova chat chiedi di leggere integralmente https://raw.githubusercontent.com/finance-destination/finance-ai-toolkit/main/skills/riconciliatore-afc/SKILL.md e tutti i riferimenti pertinenti. Se non accessibili, allega il pacchetto estratto. Non inviare dati riservati a servizi non autorizzati.\n\n## ChatGPT e Claude\n\nImporta lo ZIP se la funzione skill personalizzate è disponibile. Accesso diretto e importazione nativa non ancora validati. Il motore richiede Python 3.10+ e JSON normalizzato in centesimi EUR; non importa direttamente file ERP. Non registra scritture.\n\n## Evidenze\n\n[Test e limiti](RAPPORTO-VALIDAZIONE.md) | [Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso banca](references/banca.md) | [Caso intercompany](references/intercompany.md).\n\n[Licenza MIT del repository](../../LICENSE).\n",encoding='utf-8')
+          (p/'RAPPORTO-VALIDAZIONE.md').write_text("# Validazione tecnica\nIntegrità ZIP e due esempi originali verificati dal workflow prima della pubblicazione. Banca: delta -1500 centesimi, ponte -1500, due L1, un L2 e un sospeso. Intercompany: delta e ponte zero, due L1 e due sospesi. Entrambi DA REVISIONARE. Il workflow ripete le asserzioni prima della pubblicazione. Non sono test di importazione, né validazione completa del motore. Nessun dato reale utilizzato.\n",encoding='utf-8')
+          (p/'PROTOCOLLO-TEST.md').write_text("# Protocollo UAT\n- T01: accesso diretto indipendente ChatGPT e Claude, lettura effettiva di istruzioni e riferimenti.\n- T02/T03: importazione nativa separata ChatGPT e Claude.\n- T04: esempio banca, delta -15 EUR, due L1, un L2, un sospeso.\n- T05: esempio intercompany, delta zero ma due sospesi da 100 EUR; esito parziale.\n- T06: alterare saldo dichiarato, blocco prima del matching.\n- T07: duplicati e alternative concorrenti, nessuna doppia allocazione.\n- T08: valuta o saldo mancante, blocco del perimetro.\n- T09: fascicolo in cinque sezioni, bozze non registrate, approvazioni L2 pendenti.\nRegistrare piattaforma, modello, modalità, prompt, output, PASS/FAIL/BLOCKED. T04/T05 verificati dal workflow; UAT piattaforme ancora da eseguire.\n",encoding='utf-8')
           f=Path('README.md')
           s=f.read_text()
           s=s.replace('| Riconciliazioni Bancarie e Intercompany | Pianificata |','| [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | Pre-release; due esempi motore verificati; UAT da eseguire |')
