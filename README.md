@@ -8,19 +8,105 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 ## Catalogo
 
+28 risorse in 11 aree tematiche: 3 già presenti nel repository e 25 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
+
+[Roadmap di pubblicazione](ROADMAP.md)
+
+### Tesoreria, Working Capital & Financial Risk
+
 | Risorsa | Stato |
 |---|---|
+| Riconciliazioni Bancarie e Intercompany | Pianificata |
+| Working Capital Advisor | Pianificata |
+| Gestione Rischio Cambi | Pianificata |
+
+### Credit Management & Counterparty Risk
+
+| Risorsa | Stato |
+|---|---|
+| Credit Due Diligence | Pianificata |
+| Export Risk Screening Clienti | Pianificata |
+
+### Corporate Finance, M&A & Strategia
+
+| Risorsa | Stato |
+|---|---|
+| Valutazione d'Azienda PMI | Pianificata |
+| Due Diligence Acquisizioni M&A | Pianificata |
+| Business Model Canvas | Pianificata |
+
+### Controlling & Performance Management
+
+| Risorsa | Stato |
+|---|---|
+| Advisor Controller Industriale | Pianificata |
+| Dashboard Finanziaria | Pianificata |
 | [Analisi scostamenti Budget vs Actual](skills/analisi-scostamenti/SKILL.md) | Prototipo da validare |
-| [BPMN Process Studio v1.0](skills/bpmn-process-studio/README.md) | Renderer testato; portabilità da verificare |
-| [Contract Review v1.0](skills/contract-review/README.md) | Istruzioni pubblicate; UAT da eseguire |
-| Analisi di bilancio e riclassificazione | Pianificata |
-| Cash flow forecast a 13 settimane | Pianificata |
-| Marginalità e reporting direzionale | Pianificata |
-| Capitale circolante e adeguati assetti | Pianificata |
+
+### Business Intelligence, ERP & Data Analytics
+
+| Risorsa | Stato |
+|---|---|
+| Consulente Excel | Pianificata |
+| Assistente Dynamics 365 Business Central | Pianificata |
+| Consulente Interattivo Power BI (DAX) | Pianificata |
+| BI UX Optimizer | Pianificata |
+
+### Management Reporting & Data Communication
+
+| Risorsa | Stato |
+|---|---|
+| Consulente Data Storytelling | Pianificata |
+| Presentazioni IBCS | Pianificata |
+
+### Governance, Processi & Compliance
+
+| Risorsa | Stato |
+|---|---|
+| Procedure Aziendali (SOP) | Pianificata |
+| [Contract Review](skills/contract-review/README.md) | Pre-release; link ChatGPT e Claude validati su conferma utente; importazione nativa da verificare |
+| Privacy Expert GDPR | Pianificata |
+| [BPMN Process Studio](skills/bpmn-process-studio/README.md) | Renderer testato; portabilità da verificare |
+
+### International Trade & Customs Compliance
+
+| Risorsa | Stato |
+|---|---|
+| Advisor Dogana & Classificazione | Pianificata |
+| Consulente CBAM | Pianificata |
+
+### Sustainability & Finanza Agevolata
+
+| Risorsa | Stato |
+|---|---|
+| Consulente PPWR | Pianificata |
+| Advisor Finanza Agevolata | Pianificata |
+
+### AI Productivity & Knowledge Management
+
+| Risorsa | Stato |
+|---|---|
+| Assistente Comunicazioni Interne & Markdown Pro | Pianificata |
+| Fact-checker Pro | Pianificata |
+
+### Fiscalità d'impresa
+
+| Risorsa | Stato |
+|---|---|
+| Consulente Fiscale CFO Italia | Pianificata; sorgente da acquisire |
+
+### Backlog storico da consolidare
+
+Le seguenti quattro proposte del catalogo precedente restano da valutare, fuori dal conteggio delle 28 risorse, per evitare duplicazioni:
+
+- Analisi di bilancio e riclassificazione
+- Cash flow forecast a 13 settimane
+- Marginalità e reporting direzionale
+- Capitale circolante e adeguati assetti
 
 ## Come iniziare
 
-Consulta la [guida all'utilizzo](documentazione/guida-utilizzo.md) e il [caso dimostrativo](esempi/analisi-scostamenti.md). Le skill sono istruzioni strutturate; la compatibilità e l'installazione nativa su ChatGPT e Claude devono essere validate per ciascuna piattaforma. Non sono ancora disponibili plugin installabili.
+Consulta la [guida all'utilizzo](documentazione/guida-utilizzo.md) e il [caso dimostrativo](esempi/analisi-scostamenti.md). Le skill sono istruzioni strutturate; consultare lo stato di compatibilità di ciascuna risorsa. Contract Review è stato testato tramite link su entrambe le piattaforme; l'installazione nativa resta da validare. Non sono ancora disponibili plugin installabili.
 
 ## Metodo e qualità
 
