@@ -1,0 +1,4 @@
+interface:
+  display_name: "Riconciliatore AFC"
+  short_description: "Riconcilia banche, saldi e partite intercompany"
+  default_prompt: "Usa $riconciliatore-afc per confrontare le due fonti allegate e preparare quadratura, abbinamenti, sospesi e bozze di rettifica per la chiusura."

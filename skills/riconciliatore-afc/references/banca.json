@@ -1,0 +1,105 @@
+{
+  "modo": "banca",
+  "base": "flussi",
+  "perimetro": "Alfa | conto 1234 | banca e mastro",
+  "dal": "2026-06-01",
+  "al": "2026-06-30",
+  "valuta": "EUR",
+  "calendario": {
+    "fonte": "Calendario fittizio di giugno 2026, lun-ven",
+    "festivi": [
+      "2026-06-02"
+    ]
+  },
+  "A": {
+    "nome": "Estratto",
+    "fattore": -1,
+    "inizio": -10000000,
+    "fine": -12543050,
+    "righe": [
+      {
+        "pos": "EC!2",
+        "id": "BAN-001",
+        "data": "2026-06-03",
+        "cent": -8000000,
+        "rif": "TRN:0001",
+        "tipo": "INCASSO",
+        "testo": "Incasso Alfa"
+      },
+      {
+        "pos": "EC!3",
+        "id": "BAN-002",
+        "data": "2026-06-10",
+        "cent": 7498500,
+        "rif": "CRO:0002",
+        "tipo": "PAGAMENTO",
+        "testo": "Pagamento Beta"
+      },
+      {
+        "pos": "EC!4",
+        "id": "BAN-003",
+        "data": "2026-06-20",
+        "cent": -1200000,
+        "rif": "",
+        "tipo": "POS",
+        "testo": "Incassi POS 20 giugno",
+        "lotto": "POS-20"
+      },
+      {
+        "pos": "EC!5",
+        "id": "BAN-004",
+        "data": "2026-06-21",
+        "cent": -843050,
+        "rif": "",
+        "tipo": "POS",
+        "testo": "Incassi POS 21 giugno",
+        "lotto": "POS-20"
+      },
+      {
+        "pos": "EC!6",
+        "id": "BAN-005",
+        "data": "2026-06-30",
+        "cent": 1500,
+        "rif": "",
+        "tipo": "ONERE",
+        "testo": "Commissione bancaria"
+      }
+    ]
+  },
+  "B": {
+    "nome": "Mastro",
+    "fattore": 1,
+    "inizio": 10000000,
+    "fine": 12544550,
+    "righe": [
+      {
+        "pos": "M!2",
+        "id": "MAS-501",
+        "data": "2026-06-03",
+        "cent": 8000000,
+        "rif": "TRN:0001",
+        "tipo": "INCASSO",
+        "testo": "Incasso Alfa"
+      },
+      {
+        "pos": "M!3",
+        "id": "MAS-502",
+        "data": "2026-06-11",
+        "cent": -7498500,
+        "rif": "CRO:0002",
+        "tipo": "PAGAMENTO",
+        "testo": "Pagamento Beta"
+      },
+      {
+        "pos": "M!4",
+        "id": "MAS-503",
+        "data": "2026-06-21",
+        "cent": 2043050,
+        "rif": "",
+        "tipo": "POS",
+        "testo": "Incassi POS cumulativi",
+        "lotto": "POS-20"
+      }
+    ]
+  }
+}

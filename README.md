@@ -8,7 +8,7 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 ## Catalogo
 
-28 risorse in 11 aree tematiche: 3 già presenti nel repository e 25 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
+28 risorse in 11 aree tematiche: 4 già presenti nel repository e 24 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
 
 [Roadmap di pubblicazione](ROADMAP.md)
 
@@ -16,7 +16,7 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 | Risorsa | Stato |
 |---|---|
-| Riconciliazioni Bancarie e Intercompany | Pianificata |
+| [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | Pre-release; due esempi motore verificati; UAT da eseguire |
 | Working Capital Advisor | Pianificata |
 | Gestione Rischio Cambi | Pianificata |
 

@@ -1,0 +1,2 @@
+# Validazione tecnica
+Integrità ZIP e due esempi originali verificati dal workflow prima della pubblicazione. Banca: delta -1500 centesimi, ponte -1500, due L1, un L2 e un sospeso. Intercompany: delta e ponte zero, due L1 e due sospesi. Entrambi DA REVISIONARE. Il workflow ripete le asserzioni prima della pubblicazione. Non sono test di importazione, né validazione completa del motore. Nessun dato reale utilizzato.

@@ -1,10 +1,10 @@
 # Roadmap Finance Destination
 
-Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di cui 3 già presenti e 25 pianificate. Il piano non implica che le skill siano già sviluppate o validate.
+Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di cui 4 già presenti e 24 pianificate. Il piano non implica che le skill siano già sviluppate o validate.
 
 | Ciclo | Tema | Risorse | Nuove pubblicazioni previste |
 |---|---|---|---:|
-| 1 | Tesoreria, Working Capital & Financial Risk | Riconciliazioni Bancarie e Intercompany; Working Capital Advisor; Gestione Rischio Cambi | 3 |
+| 1 | Tesoreria, Working Capital & Financial Risk | Riconciliatore AFC (pubblicato); Working Capital Advisor; Gestione Rischio Cambi | 2 |
 | 2 | Credit Management & Counterparty Risk | Credit Due Diligence; Export Risk Screening Clienti | 2 |
 | 3 | Corporate Finance, M&A & Strategia | Valutazione d'Azienda PMI; Due Diligence Acquisizioni M&A; Business Model Canvas | 3 |
 | 4 | Controlling & Performance Management | Advisor Controller Industriale; Dashboard Finanziaria; Analisi scostamenti Budget vs Actual | 2 |
@@ -15,7 +15,7 @@ Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di 
 | 9 | Sustainability & Finanza Agevolata | Consulente PPWR; Advisor Finanza Agevolata | 2 |
 | 10 | AI Productivity & Knowledge Management | Assistente Comunicazioni Interne & Markdown Pro; Fact-checker Pro | 2 |
 | 11 | Fiscalità d'impresa | Consulente Fiscale CFO Italia | 1 |
-| Totale | 11 aree | 28 risorse | 25 |
+| Totale | 11 aree | 28 risorse | 24 |
 
 ## Gate per ciascuna pubblicazione
 

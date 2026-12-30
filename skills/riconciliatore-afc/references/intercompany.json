@@ -1,0 +1,75 @@
+{
+  "modo": "intercompany",
+  "base": "aperte",
+  "perimetro": "P debiti verso F | F crediti verso P | commerciale",
+  "al": "2026-06-30",
+  "valuta": "EUR",
+  "A": {
+    "nome": "P",
+    "fattore": -1,
+    "fine": -90000,
+    "righe": [
+      {
+        "pos": "A!2",
+        "id": "A001",
+        "data": "2025-12-10",
+        "cent": -100000,
+        "rif": "F|FT|2025|S|001",
+        "tipo": "FT",
+        "testo": "FT 001"
+      },
+      {
+        "pos": "A!3",
+        "id": "A007",
+        "data": "2026-04-04",
+        "cent": 20000,
+        "rif": "F|NC|2026|S|007",
+        "tipo": "NC",
+        "testo": "NC 007"
+      },
+      {
+        "pos": "A!4",
+        "id": "A021",
+        "data": "2026-06-20",
+        "cent": -10000,
+        "rif": "F|FT|2026|S|021",
+        "tipo": "FT",
+        "testo": "FT 021"
+      }
+    ]
+  },
+  "B": {
+    "nome": "F",
+    "fattore": 1,
+    "fine": 90000,
+    "righe": [
+      {
+        "pos": "B!2",
+        "id": "B001",
+        "data": "2025-12-10",
+        "cent": 100000,
+        "rif": "F|FT|2025|S|001",
+        "tipo": "FT",
+        "testo": "FT 001"
+      },
+      {
+        "pos": "B!3",
+        "id": "B007",
+        "data": "2026-04-04",
+        "cent": -20000,
+        "rif": "F|NC|2026|S|007",
+        "tipo": "NC",
+        "testo": "NC 007"
+      },
+      {
+        "pos": "B!4",
+        "id": "B022",
+        "data": "2026-06-20",
+        "cent": 10000,
+        "rif": "F|FT|2026|S|022",
+        "tipo": "FT",
+        "testo": "FT 022"
+      }
+    ]
+  }
+}
