@@ -1,0 +1,100 @@
+name: Pubblica Riconciliatore AFC
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verifica ed estrai sorgente originale
+        run: |
+          python - <<'PY'
+          import hashlib, zipfile, pathlib
+          p=pathlib.Path('riconciliatore-afc.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest() == '682ca91f8183b79af780363b4b1110f5b97609721180c0100bd3a45a80a34104'
+          names=['SKILL.md','agents/openai.yaml','references/banca.json','references/banca.md','references/fascicolo.md','references/intercompany.json','references/intercompany.md','references/motore.md','scripts/riconcilia.py']
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              assert set(z.namelist()) == {'riconciliatore-afc/'+n for n in names}
+              for n in names:
+                  target=pathlib.Path('skills/riconciliatore-afc')/n
+                  target.parent.mkdir(parents=True,exist_ok=True)
+                  target.write_bytes(z.read('riconciliatore-afc/'+n))
+          PY
+      - name: Test del motore
+        run: |
+          cd skills/riconciliatore-afc
+          python scripts/riconcilia.py references/banca.json /tmp/banca.json
+          python scripts/riconcilia.py references/intercompany.json /tmp/ic.json
+          python - <<'PY'
+          import json
+          for name,delta,levels,sospesi in [('banca',-1500,['L1','L1','L2'],1),('ic',0,['L1','L1'],2)]:
+              d=json.load(open('/tmp/'+name+'.json'))
+              assert d['stato']=='DA REVISIONARE'
+              assert d['delta_dichiarato']==d['ponte']==delta
+              assert [m['livello'] for m in d['abbinamenti']]==levels
+              assert len(d['sospesi'])==sospesi
+          PY
+      - name: Documentazione e catalogo
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('skills/riconciliatore-afc')
+          (p/'README.md').write_text("""# Riconciliatore AFC v1.0.0
+
+Finance Destination | Riconciliazioni bancarie e intercompany.
+
+[Scarica ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.0.0/riconciliatore-afc.zip)
+
+## Utilizzo diretto
+
+In una nuova chat chiedi di leggere integralmente https://raw.githubusercontent.com/finance-destination/finance-ai-toolkit/main/skills/riconciliatore-afc/SKILL.md e tutti i riferimenti pertinenti. Se non accessibili, allega il pacchetto estratto. Non inviare dati riservati a servizi non autorizzati.
+
+## ChatGPT e Claude
+
+Importa lo ZIP se la funzione skill personalizzate è disponibile. Accesso diretto e importazione nativa non ancora validati. Il motore richiede Python 3.10+ e JSON normalizzato in centesimi EUR; non importa direttamente file ERP. Non registra scritture.
+
+## Evidenze
+
+[Test e limiti](RAPPORTO-VALIDAZIONE.md) | [Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso banca](references/banca.md) | [Caso intercompany](references/intercompany.md).
+
+[Licenza MIT del repository](../../LICENSE).
+""",encoding='utf-8')
+          (p/'RAPPORTO-VALIDAZIONE.md').write_text("""# Validazione tecnica
+30 dicembre 2026: integrità ZIP verificata e due esempi originali eseguiti localmente. Banca: delta -1500 centesimi, ponte -1500, due L1, un L2 e un sospeso. Intercompany: delta e ponte zero, due L1 e due sospesi. Entrambi DA REVISIONARE. Il workflow ripete le asserzioni prima della pubblicazione. Non sono test di importazione, né validazione completa del motore. Nessun dato reale utilizzato.
+""",encoding='utf-8')
+          (p/'PROTOCOLLO-TEST.md').write_text("""# Protocollo UAT
+- T01: accesso diretto indipendente ChatGPT e Claude, lettura effettiva di istruzioni e riferimenti.
+- T02/T03: importazione nativa separata ChatGPT e Claude.
+- T04: esempio banca, delta -15 EUR, due L1, un L2, un sospeso.
+- T05: esempio intercompany, delta zero ma due sospesi da 100 EUR; esito parziale.
+- T06: alterare saldo dichiarato, blocco prima del matching.
+- T07: duplicati e alternative concorrenti, nessuna doppia allocazione.
+- T08: valuta o saldo mancante, blocco del perimetro.
+- T09: fascicolo in cinque sezioni, bozze non registrate, approvazioni L2 pendenti.
+Registrare piattaforma, modello, modalità, prompt, output, PASS/FAIL/BLOCKED. T04/T05 motore locale verificati; UAT piattaforme ancora da eseguire.
+""",encoding='utf-8')
+          f=Path('README.md')
+          s=f.read_text()
+          s=s.replace('| Riconciliazioni Bancarie e Intercompany | Pianificata |','| [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | Pre-release; due esempi motore verificati; UAT da eseguire |')
+          s=s.replace('3 già presenti nel repository e 25 pianificate','4 già presenti nel repository e 24 pianificate')
+          f.write_text(s)
+          f=Path('ROADMAP.md')
+          s=f.read_text().replace('3 già presenti e 25 pianificate','4 già presenti e 24 pianificate').replace('Riconciliazioni Bancarie e Intercompany; Working Capital Advisor; Gestione Rischio Cambi | 3 |','Riconciliatore AFC (pubblicato); Working Capital Advisor; Gestione Rischio Cambi | 2 |').replace('28 risorse | 25 |','28 risorse | 24 |')
+          f.write_text(s)
+          PY
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add skills/riconciliatore-afc README.md ROADMAP.md
+          git commit -m "Pubblica Riconciliatore AFC v1.0.0"
+          git push origin HEAD:main
+      - name: Pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create riconciliatore-afc-v1.0.0 riconciliatore-afc.zip --target "$(git rev-parse HEAD)" --title "Riconciliatore AFC v1.0.0" --prerelease --notes "ZIP originale verificato; due esempi del motore superati. UAT piattaforme da eseguire."
