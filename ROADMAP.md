@@ -1,0 +1,28 @@
+# Roadmap Finance Destination
+
+Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di cui 3 già presenti e 25 pianificate. Il piano non implica che le skill siano già sviluppate o validate.
+
+| Ciclo | Tema | Risorse | Nuove pubblicazioni previste |
+|---|---|---|---:|
+| 1 | Tesoreria, Working Capital & Financial Risk | Riconciliazioni Bancarie e Intercompany; Working Capital Advisor; Gestione Rischio Cambi | 3 |
+| 2 | Credit Management & Counterparty Risk | Credit Due Diligence; Export Risk Screening Clienti | 2 |
+| 3 | Corporate Finance, M&A & Strategia | Valutazione d'Azienda PMI; Due Diligence Acquisizioni M&A; Business Model Canvas | 3 |
+| 4 | Controlling & Performance Management | Advisor Controller Industriale; Dashboard Finanziaria; Analisi scostamenti Budget vs Actual | 2 |
+| 5 | Business Intelligence, ERP & Data Analytics | Consulente Excel; Assistente Dynamics 365 Business Central; Consulente Interattivo Power BI (DAX); BI UX Optimizer | 4 |
+| 6 | Management Reporting & Data Communication | Consulente Data Storytelling; Presentazioni IBCS | 2 |
+| 7 | Governance, Processi & Compliance | Procedure Aziendali (SOP); Contract Review; Privacy Expert GDPR; BPMN Process Studio | 2 |
+| 8 | International Trade & Customs Compliance | Advisor Dogana & Classificazione; Consulente CBAM | 2 |
+| 9 | Sustainability & Finanza Agevolata | Consulente PPWR; Advisor Finanza Agevolata | 2 |
+| 10 | AI Productivity & Knowledge Management | Assistente Comunicazioni Interne & Markdown Pro; Fact-checker Pro | 2 |
+| 11 | Fiscalità d'impresa | Consulente Fiscale CFO Italia | 1 |
+| Totale | 11 aree | 28 risorse | 25 |
+
+## Gate per ciascuna pubblicazione
+
+1. Acquisire sorgenti originali e verificare licenze, dipendenze e assenza di dati riservati.
+2. Pubblicare istruzioni, README, caso sintetico e protocollo di test.
+3. Verificare calcoli e fonti; per fiscalità e compliance indicare giurisdizione, data e limiti professionali.
+4. Testare accesso diretto e installazione separatamente su ChatGPT e Claude; registrare evidenze e limiti.
+5. Preparare ZIP e pre-release, se applicabili; aggiornare catalogo e comunicazione LinkedIn.
+
+Consulente Fiscale CFO Italia: sorgente originale da acquisire. Le quattro proposte storiche nel README rimangono fuori dal conteggio in attesa di consolidamento.
