@@ -16,4 +16,8 @@ Importa lo ZIP se la funzione skill personalizzate è disponibile. Accesso diret
 
 [Test e limiti](RAPPORTO-VALIDAZIONE.md) | [Protocollo UAT](PROTOCOLLO-TEST.md) | [Caso banca](references/banca.md) | [Caso intercompany](references/intercompany.md).
 
-[Licenza MIT del repository](../../LICENSE).
+[Licenza MIT storica](../../LICENSES/MIT.txt).
+
+## Licenza corrente
+
+GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). Nuovo pacchetto GPL da preparare.
