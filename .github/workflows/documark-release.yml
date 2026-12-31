@@ -1,0 +1,94 @@
+name: Pubblica DocuMark Studio v1.0.0
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/documark-release.yml'
+permissions:
+  contents: write
+concurrency:
+  group: documark-release-v1
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verifica ed estrai originale
+        run: |
+          python - <<'PY'
+          import hashlib, zipfile, pathlib
+          p=pathlib.Path('documark-studio-v1.0.0.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='71d886727b7f41c7460f59cafed16c735c21fdb8129cf1514aa7af7debafeb0b'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None and len(z.namelist())==10
+              for n in z.namelist():
+                  q=pathlib.PurePosixPath(n)
+                  assert q.parts[0]=='documark-studio' and '..' not in q.parts and not q.is_absolute()
+                  dst=pathlib.Path('skills/documark-studio').joinpath(*q.parts[1:])
+                  dst.parent.mkdir(parents=True,exist_ok=True)
+                  dst.write_bytes(z.read(n))
+          PY
+      - name: Test motore
+        run: |
+          python -m pip install -r skills/documark-studio/skills/documark-conversion/requirements.txt reportlab
+          python skills/documark-studio/skills/documark-conversion/scripts/selftest.py
+      - name: Prepara sorgenti e pacchetto GPL
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile
+          root=Path('skills/documark-studio')
+          skill=root/'skills/documark-conversion/SKILL.md'
+          s=skill.read_text()
+          skill.write_text(s.replace('name: documark-conversion\n','name: documark-conversion\nlicense: GPL-3.0-only\n',1))
+          (root/'LICENSE').write_bytes(Path('LICENSE').read_bytes())
+          (root/'README.md').write_text("""# DocuMark Studio v1.0.0
+
+Conversione documentale in Markdown fedele, Finance audit e AI/RAG. Autore Pietro Santoro.
+
+[Istruzioni](skills/documark-conversion/SKILL.md) | [Guida](skills/documark-conversion/references/conversion-guide.md) | [Licenza GPL-3.0-only](LICENSE).
+
+Pre-release: 15 conversioni sintetiche, ZIP traversal, DTD XML, segmentazione RAG e conservazione output verificati dal workflow. OCR e audio non ritestati. Compatibilità e installazione native ChatGPT e Claude non validate; manifest plugin originale conservato, non certificato. Dipendenze di terzi soggette alle proprie licenze. Nessun audit indipendente dei diritti.
+
+Caso sintetico: convertire XLSX con valori negativi, formule e foglio nascosto; verificare segni, cache mancanti e copertura senza ricalcolo.
+
+[Download ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/documark-studio-v1.0.0/documark-studio-v1.0.0-gpl.zip)
+""")
+          with zipfile.ZipFile('/tmp/documark-studio-v1.0.0-gpl.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(root.rglob('*')):
+                  if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':
+                      z.write(p,Path('documark-studio')/p.relative_to(root))
+          with zipfile.ZipFile('/tmp/documark-studio-v1.0.0-gpl.zip') as z:
+              assert z.testzip() is None
+              assert z.read('documark-studio/LICENSE')==Path('LICENSE').read_bytes()
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills/documark-studio
+          git commit -m "Pubblica sorgenti DocuMark Studio GPL"
+          git push origin HEAD:main
+      - name: Pubblica pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create documark-studio-v1.0.0 /tmp/documark-studio-v1.0.0-gpl.zip --target "$(git rev-parse HEAD)" --title "DocuMark Studio v1.0.0" --prerelease --notes "GPL-3.0-only; test sintetici superati; installazioni native, OCR e audio da validare."
+      - name: Aggiorna catalogo
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('README.md')
+          s=p.read_text().replace('4 pubblicate come pre-release v1.1.0 GPL-3.0-only e 24 pianificate','5 pubblicate come pre-release GPL-3.0-only e 23 pianificate').replace('| DocuMark Studio | Pianificata |','| [DocuMark Studio](skills/documark-studio/README.md) | v1.0.0; motore testato; UAT da eseguire |')
+          s=s.replace('### Download GPLv3 v1.1.0','### Download GPLv3').replace('Migrazione di licenza, non aggiornamento funzionale.','| [DocuMark Studio](skills/documark-studio/README.md) | [v1.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/documark-studio-v1.0.0/documark-studio-v1.0.0-gpl.zip) | Motore testato |\n\nPer le quattro skill v1.1.0: migrazione di licenza, non aggiornamento funzionale.')
+          s=s.replace(' |\n\n| [DocuMark Studio]', ' |\n| [DocuMark Studio]',1)
+          p.write_text(s)
+          p=Path('ROADMAP.md')
+          s=p.read_text().replace('4 già presenti e 24 pianificate','5 già presenti e 23 pianificate').replace('DocuMark Studio; Fact-checker Pro | 2','DocuMark Studio (pubblicato); Fact-checker Pro | 1').replace('28 risorse | 24','28 risorse | 23')
+          p.write_text(s+'\nDocuMark Studio v1.0.0 pubblicato come pre-release GPL-3.0-only; restano 23 risorse pianificate.\n')
+          PY
+          git add README.md ROADMAP.md
+          git commit -m "Aggiorna catalogo con DocuMark Studio"
+          git push origin HEAD:main
