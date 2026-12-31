@@ -84,4 +84,8 @@ python scripts/render_bpmn.py examples/collaborazione.json --out collaborazione.
 python -m unittest discover -s tests -v
 ```
 
-BPMN descrittivo, non certificazione OMG. Usa dati sintetici o anonimizzati. [Licenza MIT](../../LICENSE). Progetto indipendente da OpenAI e Anthropic.
+BPMN descrittivo, non certificazione OMG. Usa dati sintetici o anonimizzati. [Licenza MIT storica](../../LICENSES/MIT.txt). Progetto indipendente da OpenAI e Anthropic.
+
+## Licenza corrente
+
+GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). Nuovo pacchetto GPL da preparare.
