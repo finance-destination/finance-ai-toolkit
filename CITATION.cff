@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se utilizzi questo progetto, cita Finance Destination e il suo autore."
+title: Finance Destination - Finance AI Toolkit
+type: software
+authors:
+  - family-names: Santoro
+    given-names: Pietro
+repository-code: https://github.com/finance-destination/finance-ai-toolkit
+license: GPL-3.0-only
