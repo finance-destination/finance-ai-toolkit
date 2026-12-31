@@ -1,4 +1,4 @@
-# Contract Review v1.0.0
+# Contract Review v1.1.0
 
 Finance Destination | Skill open source per la revisione gestionale dei contratti B2B.
 
@@ -6,9 +6,9 @@ Stato: istruzioni originali pubblicate; 7 test superati (inclusi test contestual
 
 ## Download permanente
 
-[**Scarica Contract Review v1.0.0 (ZIP)**](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip) | [Pagina della pre-release](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/contract-review-v1.0.0)
+[**Scarica Contract Review v1.1.0 (ZIP)**](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip) | [Pagina della pre-release](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/contract-review-v1.1.0)
 
-Pacchetto pubblicato il 28 dicembre 2026 tramite GitHub Releases, senza scadenza programmata. Contiene la cartella contract-review con SKILL.md, documentazione, evidenze e licenza MIT. Non occorre estrarre un archivio esterno. Integrità verificata dal workflow; download anonimo confermato dall'utente il 28 dicembre 2026 tramite Safari su iPhone; importazione nativa non ancora testata.
+Pacchetto GPLv3 pubblicato il 31 dicembre 2026. Integrità verificata dal workflow; download anonimo e importazione nativa della v1.1.0 non ancora testati. La [release storica MIT v1.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/contract-review-v1.0.0) resta disponibile; il suo download anonimo era stato confermato dall'utente il 28 dicembre 2026.
 
 ## 1. Utilizzo diretto in chat
 
@@ -23,11 +23,11 @@ Applica le istruzioni di Contract Review al contratto e agli allegati che ti for
 
 ## 2. Installazione ChatGPT
 
-Scarica il [pacchetto ZIP permanente](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip). Se il tuo account supporta l'importazione di skill, usa il menu dedicato e il formato richiesto. In alternativa allega [SKILL.md](SKILL.md) a una chat o progetto. Importazione nativa non verificata.
+Scarica il [pacchetto ZIP permanente](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip). Se il tuo account supporta l'importazione di skill, usa il menu dedicato e il formato richiesto. In alternativa allega [SKILL.md](SKILL.md) a una chat o progetto. Importazione nativa non verificata.
 
 ## 3. Installazione Claude
 
-Scarica il [pacchetto ZIP permanente](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.0.0/contract-review-v1.0.zip), contenente la cartella contract-review con SKILL.md. Se la funzione skill personalizzate è disponibile, usa il menu di caricamento dedicato. Importazione non verificata. Non è un plugin nativo pubblicato in un catalogo.
+Scarica il [pacchetto ZIP permanente](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip), contenente la cartella contract-review con SKILL.md. Se la funzione skill personalizzate è disponibile, usa il menu di caricamento dedicato. Importazione non verificata. Non è un plugin nativo pubblicato in un catalogo.
 
 ## Metodo
 
@@ -49,4 +49,8 @@ T01 PASS su Claude (configurazione dichiarata: Sonnet 5.6 medio), 28 dicembre 20
 
 ## Licenza corrente
 
-GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). Nuovo pacchetto GPL da preparare.
+GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). [Licenza GPLv3](../../LICENSE). [Changelog](../../CHANGELOG.md).
+
+## Build GPLv3 v1.1.0
+
+[Workflow riuscito](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52928140223). Integrità ZIP e controlli tecnici previsti superati. Nessun nuovo test nativo o download anonimo verificato. Migrazione di licenza, non aggiornamento funzionale.
