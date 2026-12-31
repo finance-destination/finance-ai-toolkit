@@ -1,0 +1,50 @@
+name: Esporta Brand Kit v1.1
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/brand-kit.yml'
+      - 'branding/**/*.svg'
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa renderer
+        run: sudo apt-get update && sudo apt-get install -y inkscape fonts-liberation python3-pil
+      - name: Esporta e verifica
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess, xml.etree.ElementTree as ET
+          from PIL import Image
+          files = sorted(Path('branding').rglob('*.svg'))
+          assert len(files) == 9, len(files)
+          lines = ['# Verifica tecnica Brand Kit v1.1', '', 'Rendering Inkscape; verifica dimensioni, decodifica e contenuto non uniforme. Non sostituisce ispezione visiva.', '', '| File | Dimensioni | Esito |', '|---|---|---|']
+          for src in files:
+              root = ET.parse(src).getroot()
+              size = (int(root.attrib['width']), int(root.attrib['height']))
+              dst = src.with_suffix('.png')
+              subprocess.run(['inkscape', str(src), '--export-filename='+str(dst)], check=True)
+              with Image.open(dst) as im:
+                  im.load()
+                  assert im.size == size
+                  assert any(lo != hi for lo,hi in im.convert('RGB').getextrema())
+              lines.append(f'| {dst} | {size[0]} x {size[1]} | PASS |')
+          Path('branding/VALIDAZIONE-TECNICA.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
+          PY
+      - name: Pubblica PNG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add branding
+          if ! git diff --cached --quiet; then
+            git commit -m "Esporta PNG e verifica tecnica Brand Kit v1.1"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brand-kit-v1.1
+          path: branding/
