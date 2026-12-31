@@ -97,7 +97,7 @@ Migrazione di licenza, non aggiornamento funzionale. Download anonimo dei nuovi 
 
 | Risorsa | Stato |
 |---|---|
-| Assistente Comunicazioni Interne & Markdown Pro | Pianificata |
+| DocuMark Studio | Pianificata |
 | Fact-checker Pro | Pianificata |
 
 ### Fiscalità d'impresa
