@@ -24,3 +24,7 @@ Tipografia consigliata per nuovi contenuti: Bebas Neue per titoli, Inter per tes
 Non deformare il marchio, non alterare i colori distintivi e mantenere spazio libero attorno al logo. I file SVG sono sorgenti modificabili. Esportare in PNG alle dimensioni indicate prima del caricamento sulle piattaforme. I testi dei banner usano font di sistema come fallback. Verificare anteprima e ritagli prima della pubblicazione. Il template post contiene un esempio sostituibile.
 
 Versione iniziale da approvare visivamente. Nessuna verifica di disponibilità del marchio effettuata.
+
+## Diritti sull'identità visiva
+
+Branding escluso dalla nuova concessione GPL, nei limiti dei diritti detenuti. Restano impregiudicate le concessioni MIT storiche e gli usi consentiti dalla legge. Vedi [LICENSING.md](../LICENSING.md).
