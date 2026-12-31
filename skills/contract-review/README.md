@@ -41,8 +41,12 @@ Controllo documentale, TCO, scenari base/stress/exit, scoring ponderato, red fla
 
 La seconda esecuzione di pubblicazione ha restituito un errore di tag duplicato perché la pre-release esisteva già; non ha annullato la prima pubblicazione.
 
-[Licenza MIT](../../LICENSE). Progetto indipendente da OpenAI e Anthropic.
+[Licenza MIT storica](../../LICENSES/MIT.txt). Progetto indipendente da OpenAI e Anthropic.
 
 ## Test indipendente tramite link
 
 T01 PASS su Claude (configurazione dichiarata: Sonnet 5.6 medio), 28 dicembre 2026. Lettura senza allegati e chat indipendente confermate dall'utente. [Evidenza e osservazioni](EVIDENZA-T01-CLAUDE.md). T01 PASS anche su ChatGPT GPT-6.2 Immediato, con chat indipendente e lettura senza allegati confermate dall'utente. [Evidenza ChatGPT](EVIDENZA-T01-CHATGPT.md) | [Benchmark comparativo](BENCHMARK-CHATGPT-CLAUDE.md). Installazioni native T02 e T03 ancora bloccate.
+
+## Licenza corrente
+
+GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). Nuovo pacchetto GPL da preparare.
