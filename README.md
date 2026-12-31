@@ -135,7 +135,7 @@ Leggi [CONTRIBUTING.md](CONTRIBUTING.md). Il progetto è in fase iniziale.
 
 ## Identità visiva
 
-Consulta il [Brand Kit v1.0](branding/README.md) per logo, palette e risorse GitHub e LinkedIn.
+Consulta il [Brand Kit v1.1](branding/README.md) per logo, palette e risorse GitHub e LinkedIn.
 
 ## Autore e contatti
 
