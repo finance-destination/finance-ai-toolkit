@@ -27,8 +27,11 @@ Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di 
 
 Consulente Fiscale CFO Italia: sorgente originale da acquisire. Le quattro proposte storiche nel README rimangono fuori dal conteggio in attesa di consolidamento.
 
-## Aggiornamento 31 dicembre 2026
+## Cronologia degli aggiornamenti
 
-Quattro pre-release v1.1.0 GPL-3.0-only pubblicate. Restano 24 risorse pianificate. Migrazione di licenza, non avanzamento della validazione funzionale. [Changelog](CHANGELOG.md).
+| Data | Aggiornamento | Pubblicate | Pianificate | Avanzamento pubblicazioni |
+|---|---|---:|---:|---:|
+| 31 dicembre 2026, mattina | Migrazione GPL-3.0-only delle quattro skill esistenti a v1.1.0; nessun avanzamento della validazione funzionale. [Changelog](CHANGELOG.md) | 4 | 24 | 14,3% |
+| 31 dicembre 2026, ore 16:20 CET | Pubblicazione di [DocuMark Studio v1.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/documark-studio-v1.0.0) in sostituzione della risorsa pianificata Assistente Comunicazioni Interne & Markdown Pro | 5 | 23 | 17,9% |
 
-DocuMark Studio v1.0.0 pubblicato come pre-release GPL-3.0-only; restano 23 risorse pianificate.
+**Situazione corrente:** 5 risorse pubblicate in pre-release GPL-3.0-only e 23 pianificate, su 28 complessive in 11 aree. L'avanzamento misura le pubblicazioni, non il completamento dei collaudi. DocuMark Studio ha superato i test sintetici del motore; installazioni native e funzionalità opzionali OCR/audio da validare.
