@@ -8,15 +8,26 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 ## Catalogo
 
-28 risorse in 11 aree tematiche: 4 già presenti nel repository e 24 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
+28 risorse in 11 aree tematiche: 4 pubblicate come pre-release v1.1.0 GPL-3.0-only e 24 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
 
-[Roadmap di pubblicazione](ROADMAP.md)
+[Roadmap di pubblicazione](ROADMAP.md) | [Changelog v1.1.0](CHANGELOG.md) | [Tutte le release](https://github.com/finance-destination/finance-ai-toolkit/releases)
+
+### Download GPLv3 v1.1.0
+
+| Skill | ZIP | Stato |
+|---|---|---|
+| [Analisi scostamenti](skills/analisi-scostamenti/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | Prototipo |
+| [BPMN Process Studio](skills/bpmn-process-studio/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/bpmn-process-studio-v1.1.0/bpmn-process-studio-v1.1.0.zip) | Renderer testato |
+| [Contract Review](skills/contract-review/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip) | Test contestuali e link storici |
+| [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.1.0/riconciliatore-afc-v1.1.0.zip) | Due esempi motore verificati |
+
+Migrazione di licenza, non aggiornamento funzionale. Download anonimo dei nuovi ZIP e installazioni native da verificare.
 
 ### Tesoreria, Working Capital & Financial Risk
 
 | Risorsa | Stato |
 |---|---|
-| [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | Pre-release; due esempi motore verificati; UAT da eseguire |
+| [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | v1.1.0; due esempi motore verificati; UAT da eseguire |
 | Working Capital Advisor | Pianificata |
 | Gestione Rischio Cambi | Pianificata |
 
@@ -41,7 +52,7 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 |---|---|
 | Advisor Controller Industriale | Pianificata |
 | Dashboard Finanziaria | Pianificata |
-| [Analisi scostamenti Budget vs Actual](skills/analisi-scostamenti/SKILL.md) | Prototipo da validare |
+| [Analisi scostamenti Budget vs Actual](skills/analisi-scostamenti/README.md) | v1.1.0; prototipo da validare |
 
 ### Business Intelligence, ERP & Data Analytics
 
@@ -64,9 +75,9 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 | Risorsa | Stato |
 |---|---|
 | Procedure Aziendali (SOP) | Pianificata |
-| [Contract Review](skills/contract-review/README.md) | Pre-release; link ChatGPT e Claude validati su conferma utente; importazione nativa da verificare |
+| [Contract Review](skills/contract-review/README.md) | v1.1.0; link ChatGPT e Claude validati su conferma utente; importazione nativa da verificare |
 | Privacy Expert GDPR | Pianificata |
-| [BPMN Process Studio](skills/bpmn-process-studio/README.md) | Renderer testato; portabilità da verificare |
+| [BPMN Process Studio](skills/bpmn-process-studio/README.md) | v1.1.0; renderer testato; portabilità da verificare |
 
 ### International Trade & Customs Compliance
 
