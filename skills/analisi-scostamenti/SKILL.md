@@ -1,4 +1,5 @@
 ---
+license: GPL-3.0-only
 name: analisi-scostamenti
 description: Analizza scostamenti Actual rispetto a Budget o Forecast con quadrature e commenti direzionali.
 ---
