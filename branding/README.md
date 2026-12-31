@@ -1,4 +1,4 @@
-# Brand Kit v1.0
+# Brand Kit v1.1
 
 Identità derivata dalla copertina Finance Destination. Versione vettoriale iniziale: lettering geometrico originale, I rossa, A gialla, simbolo bersaglio. Non è una riproduzione esatta della tipografia del libro.
 
@@ -23,8 +23,23 @@ Tipografia consigliata per nuovi contenuti: Bebas Neue per titoli, Inter per tes
 
 Non deformare il marchio, non alterare i colori distintivi e mantenere spazio libero attorno al logo. I file SVG sono sorgenti modificabili. Esportare in PNG alle dimensioni indicate prima del caricamento sulle piattaforme. I testi dei banner usano font di sistema come fallback. Verificare anteprima e ritagli prima della pubblicazione. Il template post contiene un esempio sostituibile.
 
-Versione iniziale da approvare visivamente. Nessuna verifica di disponibilità del marchio effettuata.
+Versione 1.1 da verificare visivamente sulle piattaforme. Nessuna verifica di disponibilità del marchio effettuata.
 
 ## Diritti sull'identità visiva
 
 Branding escluso dalla nuova concessione GPL, nei limiti dei diritti detenuti. Restano impregiudicate le concessioni MIT storiche e gli usi consentiti dalla legge. Vedi [LICENSING.md](../LICENSING.md).
+
+## Identità del fondatore
+
+Pietro Santoro, Founder & Project Maintainer, Finance & Controlling Manager. [LinkedIn](https://www.linkedin.com/in/pisantoro/) | [Autore](../AUTHORS.md).
+
+- [Firma estesa SVG](firma/firma-estesa.svg): documenti e presentazioni.
+- [Firma compatta SVG](firma/firma-compatta.svg): post e infografiche.
+
+## Regole di attribuzione
+
+Finance Destination resta l'identità principale; il nome del fondatore è secondario. Non incorporare il nome nei loghi o nell'avatar. Usare le firme coordinate per contenuti ufficiali; non suggerire approvazioni o affiliazioni non autorizzate. Nei documenti usare nome, qualifica e link LinkedIn come footer testuale.
+
+## Changelog v1.1 | 31 dicembre 2026
+
+Aggiornate copertina GitHub, banner LinkedIn e template post con attribuzione professionale; aggiunte due firme SVG. Logo, avatar, palette e tipografia invariati. Versionamento indipendente dalle skill. Social preview GitHub da caricare manualmente nelle impostazioni.
