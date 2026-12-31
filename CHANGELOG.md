@@ -1,0 +1,18 @@
+# Changelog Finance Destination
+
+## v1.1.0 | 31 dicembre 2026
+
+Migrazione di licenza, non aggiornamento funzionale. Nuove revisioni originali GPL-3.0-only; concessioni MIT storiche preservate. Branding escluso dalla nuova concessione nei limiti dei diritti detenuti. [Politica licenze](LICENSING.md).
+
+| Skill | Release | ZIP |
+|---|---|---|
+| analisi-scostamenti | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v1.1.0) | [Download](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) |
+| bpmn-process-studio | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/bpmn-process-studio-v1.1.0) | [Download](https://github.com/finance-destination/finance-ai-toolkit/releases/download/bpmn-process-studio-v1.1.0/bpmn-process-studio-v1.1.0.zip) |
+| contract-review | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/contract-review-v1.1.0) | [Download](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip) |
+| riconciliatore-afc | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/riconciliatore-afc-v1.1.0) | [Download](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.1.0/riconciliatore-afc-v1.1.0.zip) |
+
+### Evidenze tecniche
+
+[Workflow 52928140223](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52928140223) completato con successo. Test renderer BPMN e due esempi strict, due casi riconciliazione, asserzioni TCO e scoring Contract Review, integrità ZIP e inclusione GPL verificati dal workflow. Quattro pre-release create, senza sostituire quelle storiche. Analisi scostamenti resta prototipo. Nessun nuovo test nativo o download anonimo verificato; audit diritti di terzi aperto. Avviso deprecazione Node.js 20 non bloccante.
+
+I pacchetti sono snapshot del commit 3ddd204026d77e9e8f6b8809f39f4e6b6319bb8a; gli aggiornamenti editoriali successivi dei README su main non modificano gli ZIP già pubblicati.
