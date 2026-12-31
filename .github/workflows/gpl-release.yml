@@ -1,0 +1,81 @@
+name: Pubblica skill GPLv3 v1.1.0
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test BPMN
+        working-directory: skills/bpmn-process-studio
+        run: |
+          python -m unittest discover -s tests -v
+          mkdir -p output
+          python scripts/render_bpmn.py examples/approvazione-acquisto.json --out output/approvazione-acquisto.svg --strict
+          python scripts/render_bpmn.py examples/collaborazione.json --out output/collaborazione.svg --strict
+      - name: Test riconciliazioni
+        working-directory: skills/riconciliatore-afc
+        run: |
+          python scripts/riconcilia.py references/banca.json /tmp/banca.json
+          python scripts/riconcilia.py references/intercompany.json /tmp/ic.json
+          python - <<'PY'
+          import json
+          for name,delta,levels,sospesi in [('banca',-1500,['L1','L1','L2'],1),('ic',0,['L1','L1'],2)]:
+              d=json.load(open('/tmp/'+name+'.json'))
+              assert d['stato']=='DA REVISIONARE'
+              assert d['delta_dichiarato']==d['ponte']==delta
+              assert [m['livello'] for m in d['abbinamenti']]==levels
+              assert len(d['sospesi'])==sospesi
+          PY
+      - name: Verifica Contract Review e prepara pacchetti
+        run: |
+          python - <<'PY'
+          import pathlib, re, zipfile
+          P=pathlib.Path
+          root=P('skills')
+          license=P('LICENSE').read_bytes()
+          assert b'GNU GENERAL PUBLIC LICENSE' in license and b'Version 3, 29 June 2007' in license
+          assert list(map(int,re.findall(r': (\d+)%;?',(root/'contract-review/SKILL.md').read_text())))==[20,20,15,15,10,10,5,5]
+          assert [2000+500*12,500*12,2000+500*24,500*12]==[8000,6000,14000,6000]
+          assert len(re.findall(r'^## ',(root/'contract-review/EVIDENZA-T09.md').read_text(),re.M))==15
+          P('dist').mkdir(exist_ok=True)
+          for name in ['analisi-scostamenti','bpmn-process-studio','contract-review','riconciliatore-afc']:
+              p=root/name
+              assert (p/'SKILL.md').is_file()
+              dest=P('dist')/(name+'-v1.1.0.zip')
+              with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as z:
+                  for f in sorted(p.rglob('*')):
+                      if f.is_file() and not f.is_symlink() and '__pycache__' not in f.parts and f.suffix!='.pyc' and f.name not in ['LICENSE','LICENSING.md','LICENSE-MIT.txt']:
+                          z.write(f,name+'/'+f.relative_to(p).as_posix())
+                  z.writestr(name+'/LICENSE',license)
+                  z.write('LICENSING.md',name+'/LICENSING.md')
+                  z.write('LICENSES/MIT.txt',name+'/LICENSE-MIT.txt')
+                  z.writestr(name+'/VERSION.txt','1.1.0\nGPL-3.0-only\nMigrazione licenza; nessuna nuova validazione nativa.\n')
+                  if name=='analisi-scostamenti':
+                      z.write('esempi/analisi-scostamenti.md',name+'/CASO-APPLICATIVO.md')
+              with zipfile.ZipFile(dest) as z:
+                  assert z.testzip() is None
+                  assert z.read(name+'/LICENSE')==license
+                  assert name+'/SKILL.md' in z.namelist()
+                  assert len(z.namelist())==len(set(z.namelist()))
+              print(dest)
+          PY
+      - name: Pubblica pre-release senza sovrascrivere versioni esistenti
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for name in analisi-scostamenti bpmn-process-studio contract-review riconciliatore-afc; do
+            tag="$name-v1.1.0"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "Release esistente: $tag; nessuna sovrascrittura"
+              exit 1
+            fi
+          done
+          for name in analisi-scostamenti bpmn-process-studio contract-review riconciliatore-afc; do
+            gh release create "$name-v1.1.0" "dist/$name-v1.1.0.zip" --target "$GITHUB_SHA" --title "$name v1.1.0" --prerelease --notes "Migrazione GPL-3.0-only. Le concessioni MIT storiche restano valide. Test tecnici limitati; nessuna nuova validazione nativa. Analisi scostamenti resta prototipo."
+          done
