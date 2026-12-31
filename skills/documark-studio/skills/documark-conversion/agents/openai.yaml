@@ -1,0 +1,6 @@
+interface:
+  display_name: "DocuMark Studio"
+  short_description: "Conversione documenti Markdown"
+  default_prompt: "Converti i file allegati in Markdown fedele, con report qualità e riferimenti alle fonti."
+policy:
+  allow_implicit_invocation: true

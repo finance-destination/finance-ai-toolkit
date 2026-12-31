@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "documark-studio",
+  "version": "1.0.0",
+  "description": "Conversione documentale in Markdown con motore Python originale, controlli qualità, profilo Finance e segmentazione RAG.",
+  "author": {"name": "Pietro Santoro"},
+  "keywords": ["markdown", "document conversion", "finance", "RAG", "OCR"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DocuMark Studio",
+        "shortDescription": "Da documenti a Markdown",
+        "longDescription": "Converti documenti e archivi autorizzati in Markdown con un motore originale e un workflow orientato alla fedeltà dei dati. Supporta PDF, Word, Excel, PowerPoint, CSV, JSON, XML, HTML, EPUB, ZIP, EML e testo; OCR e audio parlato dipendono da componenti locali opzionali. Produce report qualità e metadati di origine. Profili Fedele, Finance audit e AI/RAG. Le risorse web sono gestite attraverso un workflow assistito, senza accessi di rete del motore.",
+        "developerName": "Pietro Santoro",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": ["Converti i file allegati in Markdown fedele con report qualità.", "Applica il profilo Finance audit a questo documento.", "Crea Markdown e segmenti RAG dai documenti allegati."],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
