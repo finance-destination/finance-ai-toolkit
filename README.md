@@ -8,11 +8,11 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 ## Catalogo
 
-28 risorse in 11 aree tematiche: 4 pubblicate come pre-release v1.1.0 GPL-3.0-only e 24 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
+28 risorse in 11 aree tematiche: 5 pubblicate come pre-release GPL-3.0-only e 23 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
 
 [Roadmap di pubblicazione](ROADMAP.md) | [Changelog v1.1.0](CHANGELOG.md) | [Tutte le release](https://github.com/finance-destination/finance-ai-toolkit/releases)
 
-### Download GPLv3 v1.1.0
+### Download GPLv3
 
 | Skill | ZIP | Stato |
 |---|---|---|
@@ -20,8 +20,9 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 | [BPMN Process Studio](skills/bpmn-process-studio/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/bpmn-process-studio-v1.1.0/bpmn-process-studio-v1.1.0.zip) | Renderer testato |
 | [Contract Review](skills/contract-review/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip) | Test contestuali e link storici |
 | [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.1.0/riconciliatore-afc-v1.1.0.zip) | Due esempi motore verificati |
+| [DocuMark Studio](skills/documark-studio/README.md) | [v1.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/documark-studio-v1.0.0/documark-studio-v1.0.0-gpl.zip) | Motore testato |
 
-Migrazione di licenza, non aggiornamento funzionale. Download anonimo dei nuovi ZIP e installazioni native da verificare.
+Per le quattro skill v1.1.0: migrazione di licenza, non aggiornamento funzionale. Download anonimo dei nuovi ZIP e installazioni native da verificare.
 
 ### Tesoreria, Working Capital & Financial Risk
 
@@ -97,7 +98,7 @@ Migrazione di licenza, non aggiornamento funzionale. Download anonimo dei nuovi 
 
 | Risorsa | Stato |
 |---|---|
-| DocuMark Studio | Pianificata |
+| [DocuMark Studio](skills/documark-studio/README.md) | v1.0.0; motore testato; UAT da eseguire |
 | Fact-checker Pro | Pianificata |
 
 ### Fiscalità d'impresa

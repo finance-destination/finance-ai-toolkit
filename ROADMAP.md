@@ -1,6 +1,6 @@
 # Roadmap Finance Destination
 
-Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di cui 4 già presenti e 24 pianificate. Il piano non implica che le skill siano già sviluppate o validate.
+Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di cui 5 già presenti e 23 pianificate. Il piano non implica che le skill siano già sviluppate o validate.
 
 | Ciclo | Tema | Risorse | Nuove pubblicazioni previste |
 |---|---|---|---:|
@@ -13,9 +13,9 @@ Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di 
 | 7 | Governance, Processi & Compliance | Procedure Aziendali (SOP); Contract Review; Privacy Expert GDPR; BPMN Process Studio | 2 |
 | 8 | International Trade & Customs Compliance | Advisor Dogana & Classificazione; Consulente CBAM | 2 |
 | 9 | Sustainability & Finanza Agevolata | Consulente PPWR; Advisor Finanza Agevolata | 2 |
-| 10 | AI Productivity & Knowledge Management | DocuMark Studio; Fact-checker Pro | 2 |
+| 10 | AI Productivity & Knowledge Management | DocuMark Studio (pubblicato); Fact-checker Pro | 1 |
 | 11 | Fiscalità d'impresa | Consulente Fiscale CFO Italia | 1 |
-| Totale | 11 aree | 28 risorse | 24 |
+| Totale | 11 aree | 28 risorse | 23 |
 
 ## Gate per ciascuna pubblicazione
 
@@ -30,3 +30,5 @@ Consulente Fiscale CFO Italia: sorgente originale da acquisire. Le quattro propo
 ## Aggiornamento 31 dicembre 2026
 
 Quattro pre-release v1.1.0 GPL-3.0-only pubblicate. Restano 24 risorse pianificate. Migrazione di licenza, non avanzamento della validazione funzionale. [Changelog](CHANGELOG.md).
+
+DocuMark Studio v1.0.0 pubblicato come pre-release GPL-3.0-only; restano 23 risorse pianificate.
