@@ -1,8 +1,8 @@
-# Riconciliatore AFC v1.0.0
+# Riconciliatore AFC v1.1.0
 
 Finance Destination | Riconciliazioni bancarie e intercompany.
 
-[Scarica ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.0.0/riconciliatore-afc.zip)
+[Scarica ZIP v1.1.0 GPLv3](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.1.0/riconciliatore-afc-v1.1.0.zip) | [Pre-release](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/riconciliatore-afc-v1.1.0) | [Release storica MIT](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/riconciliatore-afc-v1.0.0)
 
 ## Utilizzo diretto
 
@@ -20,4 +20,8 @@ Importa lo ZIP se la funzione skill personalizzate è disponibile. Accesso diret
 
 ## Licenza corrente
 
-GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). Nuovo pacchetto GPL da preparare.
+GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). [Licenza GPLv3](../../LICENSE). [Changelog](../../CHANGELOG.md).
+
+## Build GPLv3 v1.1.0
+
+[Workflow riuscito](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52928140223). Integrità ZIP e controlli tecnici previsti superati. Nessun nuovo test nativo o download anonimo verificato. Migrazione di licenza, non aggiornamento funzionale.
