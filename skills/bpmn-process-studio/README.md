@@ -1,4 +1,4 @@
-# BPMN Process Studio v1.0
+# BPMN Process Studio v1.1.0
 
 **Finance Destination | Skill open source per la modellazione dei processi aziendali**
 
@@ -27,7 +27,9 @@ Chiedimi ora di fornire la procedura.
 
 ## Download del pacchetto
 
-[Scarica ZIP v1.0 (GitHub Actions)](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52186359453/artifacts/18005873012). Richiede login GitHub; scadenza 27 marzo 2027. Estrai l'archivio esterno e conserva lo ZIP interno bpmn-process-studio-v1.0.zip. Include i due SVG della build testata. Non è una release permanente.
+[Scarica ZIP v1.1.0 GPLv3](https://github.com/finance-destination/finance-ai-toolkit/releases/download/bpmn-process-studio-v1.1.0/bpmn-process-studio-v1.1.0.zip) | [Pre-release](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/bpmn-process-studio-v1.1.0). Pacchetto permanente con i due SVG generati dal workflow; download anonimo e importazione nativa non verificati.
+
+[Artifact storico v1.0 MIT](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52186359453/artifacts/18005873012), soggetto a scadenza e login.
 
 Alternativa pubblica: [scarica i sorgenti del repository](https://github.com/finance-destination/finance-ai-toolkit/archive/refs/heads/main.zip), estrai la cartella skills/bpmn-process-studio e comprimila mantenendo bpmn-process-studio/SKILL.md. Questo archivio segue main, non è la build immutabile testata. Controlla il codice prima di installarlo.
 
@@ -46,7 +48,7 @@ Se il menu non è disponibile, usa la modalità 1 o le istruzioni di un progetto
 
 Secondo la [guida ufficiale Anthropic](https://support.claude.com/en/articles/12512180-use-skills-in-claude), abilita l'esecuzione di codice e la creazione di file, se disponibili.
 
-1. Scarica lo ZIP interno della skill.
+1. Scarica lo ZIP v1.1.0 della skill.
 2. Apri Plugin > Add > Upload plugin (oppure Customize > Skills > Create skill > Upload a skill, se presente).
 3. Carica lo ZIP contenente la cartella bpmn-process-studio con SKILL.md e risorse.
 4. Abilita la skill e apri una nuova chat.
@@ -65,12 +67,12 @@ Il richiedente compila una richiesta di acquisto. Il responsabile la valuta. Se 
 |---|---|
 | Renderer Python | Testato: 2 unittest, 3 scenari superati |
 | Due esempi SVG | Rendering strict senza errori o warning |
-| Verifica visiva esempi | Completata, secondo rapporto pubblicato |
+| Verifica visiva esempi | Da confermare con evidenze visive indipendenti |
 | Utilizzo tramite link in chat indipendente | Da testare |
 | Installazione nativa ChatGPT | Da testare |
 | Installazione nativa Claude | Da testare |
 | BPMN XML importabile | Non validato |
-| Release ZIP permanente | Non disponibile |
+| Release ZIP permanente | v1.1.0 pubblicata |
 
 [Test e log](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52186359453) · [Validazione grafica](VALIDAZIONE-GRAFICA.md) · [Protocollo UAT](PROTOCOLLO-TEST-PIATTAFORME.md).
 
@@ -88,4 +90,8 @@ BPMN descrittivo, non certificazione OMG. Usa dati sintetici o anonimizzati. [Li
 
 ## Licenza corrente
 
-GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). Nuovo pacchetto GPL da preparare.
+GPL-3.0-only per le nuove revisioni originali. I pacchetti storici mantengono le condizioni MIT originarie. Vedi [LICENSING.md](../../LICENSING.md). [Licenza GPLv3](../../LICENSE). [Changelog](../../CHANGELOG.md).
+
+## Build GPLv3 v1.1.0
+
+[Workflow riuscito](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/52928140223). Integrità ZIP e controlli tecnici previsti superati. Nessun nuovo test nativo o download anonimo verificato. Migrazione di licenza, non aggiornamento funzionale.
