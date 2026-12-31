@@ -13,7 +13,7 @@ Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di 
 | 7 | Governance, Processi & Compliance | Procedure Aziendali (SOP); Contract Review; Privacy Expert GDPR; BPMN Process Studio | 2 |
 | 8 | International Trade & Customs Compliance | Advisor Dogana & Classificazione; Consulente CBAM | 2 |
 | 9 | Sustainability & Finanza Agevolata | Consulente PPWR; Advisor Finanza Agevolata | 2 |
-| 10 | AI Productivity & Knowledge Management | Assistente Comunicazioni Interne & Markdown Pro; Fact-checker Pro | 2 |
+| 10 | AI Productivity & Knowledge Management | DocuMark Studio; Fact-checker Pro | 2 |
 | 11 | Fiscalità d'impresa | Consulente Fiscale CFO Italia | 1 |
 | Totale | 11 aree | 28 risorse | 24 |
 
