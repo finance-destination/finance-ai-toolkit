@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: gpl-release-v1.1.0
+  cancel-in-progress: false
 jobs:
   release:
     runs-on: ubuntu-latest
@@ -41,6 +44,7 @@ jobs:
           license=P('LICENSE').read_bytes()
           assert b'GNU GENERAL PUBLIC LICENSE' in license and b'Version 3, 29 June 2007' in license
           assert list(map(int,re.findall(r': (\d+)%;?',(root/'contract-review/SKILL.md').read_text())))==[20,20,15,15,10,10,5,5]
+          assert sum(w*s for w,s in zip([20,20,15,15,10,10,5,5],[2,4,4,3,4,4,3,3]))==335
           assert [2000+500*12,500*12,2000+500*24,500*12]==[8000,6000,14000,6000]
           assert len(re.findall(r'^## ',(root/'contract-review/EVIDENZA-T09.md').read_text(),re.M))==15
           P('dist').mkdir(exist_ok=True)
@@ -65,6 +69,10 @@ jobs:
                   assert len(z.namelist())==len(set(z.namelist()))
               print(dest)
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skill-gpl-v1.1.0
+          path: dist/*.zip
       - name: Pubblica pre-release senza sovrascrivere versioni esistenti
         env:
           GH_TOKEN: ${{ github.token }}
