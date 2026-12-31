@@ -26,3 +26,7 @@ Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di 
 5. Preparare ZIP e pre-release, se applicabili; aggiornare catalogo e comunicazione LinkedIn.
 
 Consulente Fiscale CFO Italia: sorgente originale da acquisire. Le quattro proposte storiche nel README rimangono fuori dal conteggio in attesa di consolidamento.
+
+## Aggiornamento 31 dicembre 2026
+
+Quattro pre-release v1.1.0 GPL-3.0-only pubblicate. Restano 24 risorse pianificate. Migrazione di licenza, non avanzamento della validazione funzionale. [Changelog](CHANGELOG.md).
