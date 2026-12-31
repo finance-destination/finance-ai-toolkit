@@ -139,6 +139,6 @@ Consulta il [Brand Kit v1.0](branding/README.md) per logo, palette e risorse Git
 
 ## Autore e contatti
 
-Finance Destination è ideato e sviluppato dal suo fondatore con il supporto dell'intelligenza artificiale.
+Pietro Santoro, Finance & Controlling Manager, è il fondatore e maintainer di Finance Destination, progetto ideato e sviluppato con il supporto dell'intelligenza artificiale. Il progetto è dedicato all'applicazione dell'AI al controllo di gestione e ai processi amministrativi e finanziari delle PMI italiane.
 
-[Profilo LinkedIn del fondatore](https://www.linkedin.com/in/pisantoro/) per aggiornamenti sul progetto, nuove skill e approfondimenti dedicati alla funzione Finance.
+[Pietro Santoro su LinkedIn](https://www.linkedin.com/in/pisantoro/) per aggiornamenti sul progetto, nuove skill e approfondimenti dedicati alla funzione Finance.
