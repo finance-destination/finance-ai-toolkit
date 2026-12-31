@@ -27,9 +27,11 @@ jobs:
       - name: Package
         run: |
           mkdir -p dist
+          cp LICENSE skills/bpmn-process-studio/LICENSE
+          cp LICENSING.md skills/bpmn-process-studio/LICENSING.md
           cd skills
-          zip -r ../dist/bpmn-process-studio-v1.0.zip bpmn-process-studio -x '*/__pycache__/*' '*.pyc'
+          zip -r ../dist/bpmn-process-studio-v1.1.0.zip bpmn-process-studio -x '*/__pycache__/*' '*.pyc'
       - uses: actions/upload-artifact@v4
         with:
-          name: bpmn-process-studio-v1.0
-          path: dist/bpmn-process-studio-v1.0.zip
+          name: bpmn-process-studio-v1.1.0
+          path: dist/bpmn-process-studio-v1.1.0.zip
