@@ -46,18 +46,7 @@ jobs:
           s=skill.read_text()
           skill.write_text(s.replace('name: documark-conversion\n','name: documark-conversion\nlicense: GPL-3.0-only\n',1))
           (root/'LICENSE').write_bytes(Path('LICENSE').read_bytes())
-          (root/'README.md').write_text("""# DocuMark Studio v1.0.0
-
-Conversione documentale in Markdown fedele, Finance audit e AI/RAG. Autore Pietro Santoro.
-
-[Istruzioni](skills/documark-conversion/SKILL.md) | [Guida](skills/documark-conversion/references/conversion-guide.md) | [Licenza GPL-3.0-only](LICENSE).
-
-Pre-release: 15 conversioni sintetiche, ZIP traversal, DTD XML, segmentazione RAG e conservazione output verificati dal workflow. OCR e audio non ritestati. Compatibilità e installazione native ChatGPT e Claude non validate; manifest plugin originale conservato, non certificato. Dipendenze di terzi soggette alle proprie licenze. Nessun audit indipendente dei diritti.
-
-Caso sintetico: convertire XLSX con valori negativi, formule e foglio nascosto; verificare segni, cache mancanti e copertura senza ricalcolo.
-
-[Download ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/documark-studio-v1.0.0/documark-studio-v1.0.0-gpl.zip)
-""")
+          (root/'README.md').write_text("# DocuMark Studio v1.0.0\n\nConversione documentale in Markdown fedele, Finance audit e AI/RAG. Autore Pietro Santoro.\n\n[Istruzioni](skills/documark-conversion/SKILL.md) | [Guida](skills/documark-conversion/references/conversion-guide.md) | [Licenza GPL-3.0-only](LICENSE).\n\nPre-release: test sintetici verificati dal workflow. OCR e audio non ritestati. Installazioni native non validate; manifest originale non certificato. Dipendenze di terzi soggette alle proprie licenze.\n\n[Download ZIP](https://github.com/finance-destination/finance-ai-toolkit/releases/download/documark-studio-v1.0.0/documark-studio-v1.0.0-gpl.zip)\n")
           with zipfile.ZipFile('/tmp/documark-studio-v1.0.0-gpl.zip','w',zipfile.ZIP_DEFLATED) as z:
               for p in sorted(root.rglob('*')):
                   if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':
