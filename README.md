@@ -120,7 +120,7 @@ Leggi [CONTRIBUTING.md](CONTRIBUTING.md). Il progetto è in fase iniziale.
 
 ## Licenza e indipendenza
 
-[MIT](LICENSE). Progetto indipendente, non affiliato a OpenAI o Anthropic.
+[GPL-3.0-only](LICENSE) per le nuove revisioni. Le versioni storiche MIT conservano i diritti originari. [Politica delle licenze](LICENSING.md). Progetto indipendente, non affiliato a OpenAI o Anthropic.
 
 ## Identità visiva
 
