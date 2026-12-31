@@ -22,11 +22,13 @@ jobs:
           assert sum(weights)==100
           assert sum(w*s for w,s in zip(weights,[2,4,4,3,4,4,3,3]))==335
           assert [2000+500*12,500*12,2000+500*24,500*12]==[8000,6000,14000,6000]
-          with zipfile.ZipFile('contract-review-v1.0.zip','w',zipfile.ZIP_DEFLATED) as z:
+          with zipfile.ZipFile('contract-review-v1.1.0.zip','w',zipfile.ZIP_DEFLATED) as z:
               for f in sorted(p.glob('*.md')):
                   z.write(f,'contract-review/'+f.name)
               z.write('LICENSE','contract-review/LICENSE')
-          with zipfile.ZipFile('contract-review-v1.0.zip') as z:
+              z.write('LICENSING.md','contract-review/LICENSING.md')
+              z.write('LICENSES/MIT.txt','contract-review/LICENSE-MIT.txt')
+          with zipfile.ZipFile('contract-review-v1.1.0.zip') as z:
               assert z.testzip() is None
               assert 'contract-review/SKILL.md' in z.namelist()
               print(z.namelist())
@@ -34,5 +36,5 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: contract-review-v1.0
-          path: contract-review-v1.0.zip
+          name: contract-review-v1.1.0
+          path: contract-review-v1.1.0.zip
