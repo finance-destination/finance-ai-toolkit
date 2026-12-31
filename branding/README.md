@@ -23,7 +23,7 @@ Tipografia consigliata per nuovi contenuti: Bebas Neue per titoli, Inter per tes
 
 Non deformare il marchio, non alterare i colori distintivi e mantenere spazio libero attorno al logo. I file SVG sono sorgenti modificabili. Esportare in PNG alle dimensioni indicate prima del caricamento sulle piattaforme. I testi dei banner usano font di sistema come fallback. Verificare anteprima e ritagli prima della pubblicazione. Il template post contiene un esempio sostituibile.
 
-Versione 1.1 da verificare visivamente sulle piattaforme. Nessuna verifica di disponibilità del marchio effettuata.
+Versione 1.1: nove PNG esportati e ispezionati; ritagli effettivi sulle piattaforme da verificare. Nessuna verifica di disponibilità del marchio effettuata.
 
 ## Diritti sull'identità visiva
 
@@ -42,4 +42,18 @@ Finance Destination resta l'identità principale; il nome del fondatore è secon
 
 ## Changelog v1.1 | 31 dicembre 2026
 
-Aggiornate copertina GitHub, banner LinkedIn e template post con attribuzione professionale; aggiunte due firme SVG. Logo, avatar, palette e tipografia invariati. Versionamento indipendente dalle skill. Social preview GitHub da caricare manualmente nelle impostazioni.
+Aggiornate copertina GitHub, banner LinkedIn e template post con attribuzione professionale; aggiunte due firme SVG. Logo, avatar, palette e tipografia invariati. Versionamento indipendente dalle skill. Social preview GitHub configurata secondo conferma dell'autore; impostazioni non verificate direttamente.
+
+## Esportazioni PNG e validazione
+
+- [logo/logo-principale.png](logo/logo-principale.png)
+- [logo/logo-negativo.png](logo/logo-negativo.png)
+- [logo/logo-monocromatico.png](logo/logo-monocromatico.png)
+- [github/avatar.png](github/avatar.png)
+- [github/copertina.png](github/copertina.png)
+- [linkedin/banner.png](linkedin/banner.png)
+- [linkedin/template-post.png](linkedin/template-post.png)
+- [firma/firma-estesa.png](firma/firma-estesa.png)
+- [firma/firma-compatta.png](firma/firma-compatta.png)
+
+[Verifica tecnica](VALIDAZIONE-TECNICA.md) | [Validazione grafica](VALIDAZIONE-GRAFICA.md).
