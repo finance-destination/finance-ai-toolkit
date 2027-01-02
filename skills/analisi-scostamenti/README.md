@@ -1,6 +1,6 @@
 # Analisi scostamenti e performance v2.0.0
 
-Skill Finance Destination per CFO, controller, commercialisti e consulenti. Revisione candidata destinata a sostituire la v1.1.0; sorgenti aggiornate, nessuna nuova release pubblicata. Il modulo matematico opzionale ha 23 test unitari sintetici superati. Installazione personale ChatGPT verificata in un singolo ambiente; primo collaudo esplorativo AI documentato, UAT formale e revisione indipendente ancora da completare.
+Skill Finance Destination per CFO, controller, commercialisti e consulenti. Revisione candidata destinata a sostituire la v1.1.0; sorgenti aggiornate, nessuna nuova release pubblicata. Il modulo matematico opzionale ha 23 test unitari sintetici superati nella build originaria; 6 ulteriori test di regressione aggiunti nella revisione CI. Installazione personale ChatGPT verificata in un singolo ambiente; primo collaudo esplorativo AI documentato, UAT formale e revisione indipendente ancora da completare.
 
 [Istruzioni CRAFT](SKILL.md) | [Metodi e formule](references/metodi.md) | [Caso dimostrativo](references/caso-applicativo.md) | [Protocollo UAT](references/casi-test.md) | [Collaudo AI-01 RCS](references/collaudo-ai-01-rcs-2026.md) | [Modulo Python](scripts/variance_core.py) | [Test automatici](tests/test_variance_core.py)
 
@@ -25,6 +25,8 @@ Esempio: "Analizza Actual novembre 2026 vs novembre 2025 e Budget, YTD vs PY YTD
 [AI-01 | RCS MediaGroup, 30 settembre 2026](references/collaudo-ai-01-rcs-2026.md), eseguito il 2 gennaio 2027 su ChatGPT: 7 controlli applicabili superati, 2 non testabili. Report esplorativo su dati pubblici, con fonte, formule, risultati, valutazione retrospettiva e limiti. Nessuna validazione generalizzata o indipendente; i 26 casi UAT formali restano da eseguire sistematicamente.
 
 ## Test locali (opzionali)
+
+[Workflow CI dedicato](../../.github/workflows/analisi-scostamenti-ci.yml): Python 3.11, 3.12 e 3.13, test da sorgenti e ZIP estratto, ricostruzione e protezione da sovrascrittura. Verificare l'esito delle esecuzioni GitHub prima del rilascio. [Revisione tecnica e metodologica](references/review-v2.md).
 
 Dalla directory della skill, Python 3.11+ (standard library):
 
