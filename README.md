@@ -10,13 +10,13 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 28 risorse in 11 aree tematiche: 5 pubblicate come pre-release GPL-3.0-only e 23 pianificate. Le categorie sono editoriali; le funzionalità delle risorse pianificate saranno confermate dopo l'acquisizione delle istruzioni originali.
 
-[Roadmap di pubblicazione](ROADMAP.md) | [Changelog v1.1.0](CHANGELOG.md) | [Tutte le release](https://github.com/finance-destination/finance-ai-toolkit/releases)
+[Roadmap di pubblicazione](ROADMAP.md) | [Changelog](CHANGELOG.md) | [Tutte le release](https://github.com/finance-destination/finance-ai-toolkit/releases)
 
 ### Download GPLv3
 
 | Skill | ZIP | Stato |
 |---|---|---|
-| [Analisi scostamenti](skills/analisi-scostamenti/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | Prototipo |
+| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | [v1.1.0 storico](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | Sorgenti v2.0.0 candidate; nuova release da preparare |
 | [BPMN Process Studio](skills/bpmn-process-studio/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/bpmn-process-studio-v1.1.0/bpmn-process-studio-v1.1.0.zip) | Renderer testato |
 | [Contract Review](skills/contract-review/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip) | Test contestuali e link storici |
 | [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.1.0/riconciliatore-afc-v1.1.0.zip) | Due esempi motore verificati |
@@ -53,7 +53,7 @@ Per le quattro skill v1.1.0: migrazione di licenza, non aggiornamento funzionale
 |---|---|
 | Advisor Controller Industriale | Pianificata |
 | Dashboard Finanziaria | Pianificata |
-| [Analisi scostamenti Budget vs Actual](skills/analisi-scostamenti/README.md) | v1.1.0; prototipo da validare |
+| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | v2.0.0 candidata; 23 test unitari; [primo collaudo esplorativo AI-01 (RCS)](skills/analisi-scostamenti/references/collaudo-ai-01-rcs-2026.md); UAT formale da completare |
 
 ### Business Intelligence, ERP & Data Analytics
 
@@ -124,7 +124,7 @@ Consulta la [guida all'utilizzo](documentazione/guida-utilizzo.md) e il [caso di
 
 Ogni strumento deve documentare input, formule, convenzioni di segno, quadrature, limiti e controlli. Consulta gli [standard metodologici](documentazione/standard-metodologici.md).
 
-Usare dati sintetici o adeguatamente anonimizzati. Gli output richiedono revisione professionale prima dell'uso decisionale.
+Usare dati sintetici, adeguatamente anonimizzati o dati pubblici documentati, senza redistribuire materiali non autorizzati. Gli output richiedono revisione professionale prima dell'uso decisionale.
 
 ## Contribuire
 

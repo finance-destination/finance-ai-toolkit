@@ -1,11 +1,10 @@
-# Caso sintetico: Budget vs Actual
+# Caso dimostrativo: Analisi scostamenti e performance v2.0.0
 
-Importi in migliaia di euro, costi esposti positivi.
+Il [caso applicativo completo](../skills/analisi-scostamenti/references/caso-applicativo.md) contiene dati mensili sintetici, analisi Actual vs Previous Year, YTD, TTM, budget, forecast EAC, il caso storico Budget vs Actual e un esempio di budget flessibile, con risultati attesi e quadrature.
 
-| Voce | Budget | Actual | Delta | Delta % | Impatto sul risultato |
-|---|---:|---:|---:|---:|---:|
-| Ricavi | 100 | 110 | 10 | 10% | 10 |
-| Costi | 80 | 85 | 5 | 6,25% | -5 |
-| Risultato | 20 | 25 | 5 | 25% | 5 |
+- Nov 2026 vs Nov 2025: 12 vs 10 kEUR, delta +2.
+- YTD gen-nov 2026 vs PY YTD: 132 vs 110 kEUR, delta +22.
+- TTM dic 2025-nov 2026 vs PY TTM: 143 vs 118 kEUR, delta +25.
+- EAC FY 2026 vs Budget FY: 147 vs 132 kEUR, delta +15.
 
-Quadratura attesa: 10 - 5 = 5 = 25 - 20. Il risultato è un subtotale e non va sommato agli impatti delle singole voci. Test aggiuntivo: Budget zero, Actual 5, delta 5, percentuale N/D. Non sono disponibili informazioni sui driver commerciali o industriali.
+Altri [metodi](../skills/analisi-scostamenti/references/metodi.md) e [casi di test](../skills/analisi-scostamenti/references/casi-test.md). Tutti i dati sono inventati.
