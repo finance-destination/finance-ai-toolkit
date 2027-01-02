@@ -1,0 +1,64 @@
+name: CI Analisi scostamenti v2
+on:
+  pull_request:
+    paths:
+      - 'skills/analisi-scostamenti/**'
+      - '.github/workflows/analisi-scostamenti-ci.yml'
+      - 'LICENSE'
+      - 'LICENSING.md'
+      - 'LICENSES/**'
+  push:
+    branches: [main, feat/analisi-scostamenti-v2]
+    paths:
+      - 'skills/analisi-scostamenti/**'
+      - '.github/workflows/analisi-scostamenti-ci.yml'
+      - 'LICENSE'
+      - 'LICENSING.md'
+      - 'LICENSES/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test e compilazione
+        working-directory: skills/analisi-scostamenti
+        run: |
+          python -m compileall -q scripts tests
+          python -m unittest discover -s tests -v
+      - name: Packaging e collaudo archivio
+        working-directory: skills/analisi-scostamenti
+        run: |
+          python scripts/build_package.py --out "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip"
+          python - <<'PY'
+          import hashlib, os, pathlib, zipfile
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          p = root / 'analisi-scostamenti-v2.0.0.zip'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              assert z.read('analisi-scostamenti/LICENSE') == pathlib.Path('../../LICENSE').read_bytes()
+              assert z.read('analisi-scostamenti/LICENSE-MIT.txt') == pathlib.Path('../../LICENSES/MIT.txt').read_bytes()
+              z.extractall(root / 'extracted')
+          print('SHA256', hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          cd "$RUNNER_TEMP/extracted/analisi-scostamenti"
+          python -m unittest discover -s tests -v
+          python scripts/build_package.py --out "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip" "$RUNNER_TEMP/rebuilt.zip"
+          if python scripts/build_package.py --out "$RUNNER_TEMP/rebuilt.zip"; then
+            echo "Unexpected overwrite"; exit 1
+          fi
+          cmp "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip" "$RUNNER_TEMP/rebuilt.zip"
+      - uses: actions/upload-artifact@v5
+        with:
+          name: analisi-scostamenti-v2.0.0-py${{ matrix.python }}
+          path: ${{ runner.temp }}/analisi-scostamenti-v2.0.0.zip
