@@ -10,7 +10,7 @@ Python 3.11+ senza dipendenze esterne, dalla cartella della skill:
 python -m unittest discover -s tests -v
 ```
 
-Il modulo scripts/variance_core.py è un riferimento limitato a periodi mensili completi, decimali finiti, dati già mappati, basi omogenee e funzioni esplicitamente definite. Non importa file, cerca duplicati transazionali, riconcilia contabilità, normalizza cambi o genera commenti. I test unitari esercitano 23 casi, non la capacità del modello di eseguirli.
+Il modulo scripts/variance_core.py è un riferimento limitato a periodi mensili completi, decimali finiti, dati già mappati, basi omogenee e funzioni esplicitamente definite. Non importa file, cerca duplicati transazionali, riconcilia contabilità, normalizza cambi o genera commenti. I test unitari esercitano 29 casi (23 originari e 6 di regressione), non la capacità del modello di eseguirli.
 
 ## Casi UAT della skill (da eseguire sulle piattaforme)
 
@@ -49,4 +49,4 @@ Il modulo scripts/variance_core.py è un riferimento limitato a periodi mensili 
 - Mancanze e limiti sono dichiarati; nessun driver non supportato, nessuna falsa attestazione o azione autonoma.
 - Verificare anche la leggibilità dei commenti, formati locali e risposta nella lingua dell'utente.
 - Su ogni piattaforma eseguire test via link e/o copia integrale, poi importazione ZIP separatamente se supportata. Documentare esattamente il percorso testato, non estendere la conclusione ad altri.
-- I test UAT sopra sono specifiche, non risultati. La revisione resta candidata. Eventuali nuovi ZIP devono includere licenza GPL-3.0-only e avvisi applicabili, essere versionati e verificati senza sovrascrivere release storiche.
+- I test UAT sopra sono specifiche, non risultati. La distribuzione in pre-release non costituisce promozione a stato validato. Eventuali nuovi ZIP devono includere licenza GPL-3.0-only e avvisi applicabili, essere versionati e verificati senza sovrascrivere release storiche.
