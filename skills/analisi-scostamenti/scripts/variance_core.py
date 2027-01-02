@@ -69,6 +69,8 @@ def window(end, kind, fiscal_start_month=1, n=None):
     if type(fiscal_start_month) is not int or not 1 <= fiscal_start_month <= 12:
         raise ValueError("invalid fiscal year start")
     fiscal_offset = (int(end[5:7]) - fiscal_start_month) % 12
+    if not isinstance(kind, str):
+        raise ValueError("window kind must be a string")
     kind = kind.upper()
     if kind in ("MONTH", "MTD"):
         length = 1
@@ -100,7 +102,9 @@ def prior_window(periods, months=12):
 
 
 def _validate_periods(periods):
-    if not periods or len(set(periods)) != len(periods):
+    if not isinstance(periods, (list, tuple)) or not periods or any(not isinstance(p, str) for p in periods):
+        raise ValueError("expected a nonempty sequence of month keys")
+    if len(set(periods)) != len(periods):
         raise ValueError("missing or duplicate window keys")
     for p in periods:
         shift_month(p, 0)
@@ -154,6 +158,8 @@ def eac(actual, forecast, fy, through):
         raise ValueError("FY requires 12 consecutive months")
     if through is not None and through not in fy:
         raise ValueError("cutoff outside FY")
+    if not isinstance(actual, Mapping) or not isinstance(forecast, Mapping):
+        raise ValueError("actual and forecast must be mappings")
     end = fy.index(through) + 1 if through is not None else 0
     closed, remaining = fy[:end], fy[end:]
     if set(actual) & set(remaining) or set(forecast) & set(closed):
@@ -200,8 +206,12 @@ def pvm(base, observed):
     quantities and non-negative net prices. Caller separates new/ceased
     products and non-comparable units. Decimal residual is reported as-is.
     """
+    if not isinstance(base, Mapping) or not isinstance(observed, Mapping):
+        raise ValueError("pvm requires SKU mappings")
     if not base or base.keys() != observed.keys():
         raise ValueError("pvm requires identical nonempty comparable SKU sets")
+    if any(not isinstance(k, str) or not k or any(not isinstance(v, (list, tuple)) or len(v) != 2 for v in (base[k], observed[k])) for k in base):
+        raise ValueError("pvm requires string SKU keys and quantity/price pairs")
     rows = [(dec(base[k][0]), dec(base[k][1]), dec(observed[k][0]),
              dec(observed[k][1])) for k in sorted(base)]
     if any(q0 <= 0 or q1 <= 0 or min(p0, p1) < 0 for q0, p0, q1, p1 in rows):
