@@ -16,7 +16,7 @@ Finance Destination è un progetto open source indipendente rivolto a CFO, contr
 
 | Skill | ZIP | Stato |
 |---|---|---|
-| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | [v1.1.0 storico](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | Sorgenti v2.0.0 candidate; nuova release da preparare |
+| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | [v2.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v2.0.0/analisi-scostamenti-v2.0.0.zip) / [v1.1.0 storico](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | Pre-release v2.0.0; 29 test unitari CI; UAT aperti |
 | [BPMN Process Studio](skills/bpmn-process-studio/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/bpmn-process-studio-v1.1.0/bpmn-process-studio-v1.1.0.zip) | Renderer testato |
 | [Contract Review](skills/contract-review/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/contract-review-v1.1.0/contract-review-v1.1.0.zip) | Test contestuali e link storici |
 | [Riconciliatore AFC](skills/riconciliatore-afc/README.md) | [v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/download/riconciliatore-afc-v1.1.0/riconciliatore-afc-v1.1.0.zip) | Due esempi motore verificati |
@@ -53,7 +53,7 @@ Per le quattro skill v1.1.0: migrazione di licenza, non aggiornamento funzionale
 |---|---|
 | Advisor Controller Industriale | Pianificata |
 | Dashboard Finanziaria | Pianificata |
-| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | v2.0.0 candidata; 23 test unitari; [primo collaudo esplorativo AI-01 (RCS)](skills/analisi-scostamenti/references/collaudo-ai-01-rcs-2026.md); UAT formale da completare |
+| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | v2.0.0 pre-release; 29 test unitari CI; [primo collaudo esplorativo AI-01 (RCS)](skills/analisi-scostamenti/references/collaudo-ai-01-rcs-2026.md); UAT formale da completare |
 
 ### Business Intelligence, ERP & Data Analytics
 

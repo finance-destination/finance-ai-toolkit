@@ -1,12 +1,14 @@
 # Changelog Finance Destination
 
-## Analisi scostamenti e performance v2.0.0 | revisione candidata
+## Analisi scostamenti e performance v2.0.0 | 2 gennaio 2027
 
 - Nuova specifica CRAFT, con workflow di verifica e decision review per CFO, controller e commercialisti; scenari e periodi indipendenti (incl. YTD, TTM, rolling, FY/EAC, PY, revisioni di forecast, target e standard).
 - Regole esplicite per natura delle metriche, confrontabilità dei periodi, basi zero/negative, punti percentuali, materialità, budget flessibile, PVM, FX e residui; fatti separati dalle ipotesi e azioni condizionate alle evidenze.
 - Riferimenti, dataset sintetico multibenchmark, 23 test unitari del modulo Python opzionale passati localmente (Python 3.12) e 26 casi UAT specificati, ancora da eseguire sulle piattaforme.
 - 2 gennaio 2027: installazione personale verificata su ChatGPT e [collaudo esplorativo AI-01 su RCS MediaGroup](skills/analisi-scostamenti/references/collaudo-ai-01-rcs-2026.md). Sette controlli applicabili superati nel report, due non testabili; revisione a posteriori, singola esecuzione non indipendente. Suite UAT formale ancora da completare.
-- Nessuna nuova release pubblicata; v1.1.0 e precedenti restano archiviate. Validazione metodologica indipendente, accesso via link, portabilità e affidabilità generalizzata dei modelli da verificare. GPL-3.0-only.
+- [Pre-release v2.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v2.0.0) pubblicata; v1.1.0 e precedenti restano archiviate. Validazione metodologica indipendente, accesso via link, portabilità e affidabilità generalizzata dei modelli da verificare. GPL-3.0-only.
+
+- CI PR #1: 29 test distinti, 348 esecuzioni superate in due workflow su tre versioni Python, packaging riproducibile. Merge 8e885a4874c22179c9219ec78c79f896b1402aa5. Test e packaging ripetuti dal workflow di rilascio. [Review](skills/analisi-scostamenti/references/review-v2.md).
 
 ## v1.1.0 | 31 dicembre 2026
 
