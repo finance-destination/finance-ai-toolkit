@@ -141,6 +141,39 @@ class VarianceTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             window("2026-13", "YTD")
 
+    def test_bad_window_type(self):
+        for periods in ("2026-01", [None], [["2026-01"]]):
+            with self.assertRaises(ValueError):
+                aggregate({}, periods)
+        with self.assertRaises(ValueError):
+            window("2026-01", None)
+
+    def test_bad_pvm_shape(self):
+        for base, observed in [([], []), ({"X": (1,)}, {"X": (1, 2)}),
+                               ({1: (1, 2)}, {1: (1, 2)})]:
+            with self.assertRaises(ValueError):
+                pvm(base, observed)
+
+    def test_eac_boundary_and_mapping(self):
+        fy = window("2026-12", "FY")
+        self.assertEqual(eac({}, dict.fromkeys(fy, 2), fy, None), 24)
+        self.assertEqual(eac(dict.fromkeys(fy, 3), {}, fy, fy[-1]), 36)
+        with self.assertRaises(ValueError):
+            eac([], dict.fromkeys(fy, 2), fy, None)
+
+    def test_pvm_fractional_residual(self):
+        d = pvm({"X": (1, 1), "Y": (2, 2)}, {"X": (2, 2), "Y": (2, 3)})
+        self.assertEqual(d["delta"], 5)
+        self.assertLess(abs(d["residual"]), Decimal("1e-24"))
+
+    def test_nonpositive_ratio_base(self):
+        p = ["2026-01"]
+        self.assertIsNone(ratio({p[0]: 2}, {p[0]: -1}, p))
+
+    def test_discontinuous_window(self):
+        with self.assertRaises(ValueError):
+            aggregate({}, ["2026-01", "2026-03"])
+
 
 if __name__ == "__main__":
     unittest.main()
