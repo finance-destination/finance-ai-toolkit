@@ -13,7 +13,8 @@ SKILL = Path(__file__).resolve().parents[1]
 ROOT = SKILL.parents[1]
 FILES = (
     "README.md", "SKILL.md", "references/metodi.md", "references/casi-test.md",
-    "references/caso-applicativo.md", "scripts/variance_core.py",
+    "references/caso-applicativo.md", "references/collaudo-ai-01-rcs-2026.md",
+    "scripts/variance_core.py",
     "scripts/build_package.py", "tests/test_variance_core.py",
 )
 
@@ -34,7 +35,7 @@ def make_package(out):
                              .replace("../../LICENSING.md", "LICENSING.md")
                              .replace("../../CHANGELOG.md", "https://github.com/finance-destination/finance-ai-toolkit/blob/main/CHANGELOG.md")
                              .encode("utf-8"))
-    entries["VERSION.txt"] = (VERSION + "\nGPL-3.0-only\nCandidata; UAT AI non eseguito.\n").encode()
+    entries["VERSION.txt"] = (VERSION + "\nGPL-3.0-only\nCandidata; primo collaudo AI esplorativo, UAT formale da completare.\n").encode()
     created = False
     try:
         # x mode prevents replacing any existing archive.

@@ -53,7 +53,7 @@ Per le quattro skill v1.1.0: migrazione di licenza, non aggiornamento funzionale
 |---|---|
 | Advisor Controller Industriale | Pianificata |
 | Dashboard Finanziaria | Pianificata |
-| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | v2.0.0 candidata; 23 test unitari del modulo matematico eseguiti localmente; UAT AI da eseguire |
+| [Analisi scostamenti e performance](skills/analisi-scostamenti/README.md) | v2.0.0 candidata; 23 test unitari; [primo collaudo esplorativo AI-01 (RCS)](skills/analisi-scostamenti/references/collaudo-ai-01-rcs-2026.md); UAT formale da completare |
 
 ### Business Intelligence, ERP & Data Analytics
 
@@ -124,7 +124,7 @@ Consulta la [guida all'utilizzo](documentazione/guida-utilizzo.md) e il [caso di
 
 Ogni strumento deve documentare input, formule, convenzioni di segno, quadrature, limiti e controlli. Consulta gli [standard metodologici](documentazione/standard-metodologici.md).
 
-Usare dati sintetici o adeguatamente anonimizzati. Gli output richiedono revisione professionale prima dell'uso decisionale.
+Usare dati sintetici, adeguatamente anonimizzati o dati pubblici documentati, senza redistribuire materiali non autorizzati. Gli output richiedono revisione professionale prima dell'uso decisionale.
 
 ## Contribuire
 

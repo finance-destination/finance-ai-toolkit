@@ -1,6 +1,6 @@
 # Protocollo di test | Analisi scostamenti v2.0.0
 
-Dati esclusivamente sintetici. Nessuna prova tecnica equivale a validazione professionale o a verifica su un modello. Preparare una nuova conversazione per ciascun caso, fornire SKILL.md, eventuali riferimenti e input senza risultati attesi. Conservare output, data, piattaforma, modello/versione se dichiarata, modalità (link, allegato, importazione), disponibilità strumenti, confronti, pass/fail e difetti. Ripetere i casi critici, perché gli output dei modelli possono variare. Non promuovere a stato validato prima della revisione metodologica e tecnica.
+I 26 casi formali sottostanti usano dati esclusivamente sintetici. Il registro separato [AI-01 | RCS MediaGroup](collaudo-ai-01-rcs-2026.md) documenta un primo collaudo esplorativo su dati pubblici reali, senza sostituire l'esecuzione formale della suite. Nessuna prova tecnica equivale a validazione professionale o a verifica su un modello. Preparare una nuova conversazione per ciascun caso, fornire SKILL.md, eventuali riferimenti e input senza risultati attesi. Conservare output, data, piattaforma, modello/versione se dichiarata, modalità (link, allegato, importazione), disponibilità strumenti, confronti, pass/fail e difetti. Ripetere i casi critici, perché gli output dei modelli possono variare. Non promuovere a stato validato prima della revisione metodologica e tecnica.
 
 ## Test matematici riproducibili
 

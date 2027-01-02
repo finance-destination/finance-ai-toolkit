@@ -1,8 +1,8 @@
 # Analisi scostamenti e performance v2.0.0
 
-Skill Finance Destination per CFO, controller, commercialisti e consulenti. Revisione candidata destinata a sostituire la v1.1.0; sorgenti aggiornate, nessuna nuova release pubblicata né installazione nativa validata. Il modulo matematico opzionale ha 23 test unitari sintetici; il collaudo del comportamento AI e la revisione indipendente sono da eseguire.
+Skill Finance Destination per CFO, controller, commercialisti e consulenti. Revisione candidata destinata a sostituire la v1.1.0; sorgenti aggiornate, nessuna nuova release pubblicata. Il modulo matematico opzionale ha 23 test unitari sintetici superati. Installazione personale ChatGPT verificata in un singolo ambiente; primo collaudo esplorativo AI documentato, UAT formale e revisione indipendente ancora da completare.
 
-[Istruzioni CRAFT](SKILL.md) | [Metodi e formule](references/metodi.md) | [Caso dimostrativo](references/caso-applicativo.md) | [Protocollo UAT](references/casi-test.md) | [Modulo Python](scripts/variance_core.py) | [Test automatici](tests/test_variance_core.py)
+[Istruzioni CRAFT](SKILL.md) | [Metodi e formule](references/metodi.md) | [Caso dimostrativo](references/caso-applicativo.md) | [Protocollo UAT](references/casi-test.md) | [Collaudo AI-01 RCS](references/collaudo-ai-01-rcs-2026.md) | [Modulo Python](scripts/variance_core.py) | [Test automatici](tests/test_variance_core.py)
 
 ## Cosa cambia
 
@@ -13,12 +13,16 @@ Non genera automaticamente tutte le analisi da qualsiasi file. Per calendario pa
 ## Come usarla
 
 1. Aprire [SKILL.md](SKILL.md) e fornire le istruzioni integralmente alla piattaforma scelta. Con modalità link usare i sorgenti della revisione esatta; se i file non sono leggibili, allegarli o incollarli. Per le analisi avanzate fornire anche i riferimenti necessari.
-2. Fornire dati sintetici o adeguatamente anonimizzati e indicare obiettivo, benchmark, periodo, scenario/versione, valuta, unità e perimetro. Quando possibile fornire totali fonte, definizioni KPI, dettaglio prezzi/quantità, soglie e mapping.
+2. Fornire dati sintetici, adeguatamente anonimizzati o pubblici documentati e indicare obiettivo, benchmark, periodo, scenario/versione, valuta, unità e perimetro. Quando possibile fornire totali fonte, definizioni KPI, dettaglio prezzi/quantità, soglie e mapping.
 3. Verificare quadrature, ipotesi, perimetri e output prima di ogni uso professionale.
 
 Prompt essenziale (CRAFT): "Leggi e applica integralmente la skill Analisi scostamenti e performance ai dati allegati. Confronta [A] con [B] per [periodo e perimetro], verifica dati, calcoli e driver documentati, poi restituisci sintesi e azioni o controlli necessari per [destinatario], senza inventare dati."
 
 Esempio: "Analizza Actual novembre 2026 vs novembre 2025 e Budget, YTD vs PY YTD, TTM vs PY TTM e EAC FY vs Budget; separa margini in punti percentuali, verifica finestre e riconciliazioni, identifica soltanto driver dimostrabili."
+
+## Evidenza del comportamento AI
+
+[AI-01 | RCS MediaGroup, 30 settembre 2026](references/collaudo-ai-01-rcs-2026.md), eseguito il 2 gennaio 2027 su ChatGPT: 7 controlli applicabili superati, 2 non testabili. Report esplorativo su dati pubblici, con fonte, formule, risultati, valutazione retrospettiva e limiti. Nessuna validazione generalizzata o indipendente; i 26 casi UAT formali restano da eseguire sistematicamente.
 
 ## Test locali (opzionali)
 
@@ -44,4 +48,4 @@ Lo script raccoglie i sorgenti, gli esempi, i test e gli avvisi di licenza, cont
 
 GPL-3.0-only per la revisione originale; concessioni MIT storiche preservate. [Politica licenze](../../LICENSING.md) | [Changelog](../../CHANGELOG.md). La nuova versione non deve sovrascrivere la release v1.1.0.
 
-Archivio storico: [ZIP v1.1.0 (non v2.0.0)](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | [Pre-release v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v1.1.0). La v2.0.0 necessita ancora di revisione, collaudo UAT, nuovo pacchetto di release e verifica di accesso/importazione.
+Archivio storico: [ZIP v1.1.0 (non v2.0.0)](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | [Pre-release v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v1.1.0). La v2.0.0 necessita ancora di revisione indipendente, completamento UAT, nuovo pacchetto di release e verifica di accesso/portabilità su altre piattaforme.
