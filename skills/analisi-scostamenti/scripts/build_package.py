@@ -27,7 +27,10 @@ def make_package(out):
     entries = {name: (SKILL / name).read_bytes() for name in FILES}
     for path, target in (("LICENSE", "LICENSE"), ("LICENSING.md", "LICENSING.md"),
                          ("LICENSES/MIT.txt", "LICENSE-MIT.txt")):
-        entries[target] = (ROOT / path).read_bytes()
+        source = ROOT / path
+        if not source.is_file():
+            source = SKILL / target
+        entries[target] = source.read_bytes()
     if b"GNU GENERAL PUBLIC LICENSE" not in entries["LICENSE"] or b"Version 3" not in entries["LICENSE"]:
         raise ValueError("expected repository GPLv3 license")
     # Links adjusted only inside packaged README, not repository source.
@@ -35,6 +38,7 @@ def make_package(out):
                              .replace("../../LICENSING.md", "LICENSING.md")
                              .replace("../../CHANGELOG.md", "https://github.com/finance-destination/finance-ai-toolkit/blob/main/CHANGELOG.md")
                              .encode("utf-8"))
+    entries["LICENSING.md"] = entries["LICENSING.md"].replace(b"LICENSES/MIT.txt", b"LICENSE-MIT.txt")
     entries["VERSION.txt"] = (VERSION + "\nGPL-3.0-only\nCandidata; primo collaudo AI esplorativo, UAT formale da completare.\n").encode()
     created = False
     try:
