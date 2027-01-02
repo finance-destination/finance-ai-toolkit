@@ -6,7 +6,7 @@ license: GPL-3.0-only
 
 # Analisi scostamenti e performance | v2.0.0
 
-Stato: nuova revisione metodologica in pre-release proposta; comportamento dei modelli, accesso via link e installazione nativa non validati. Rispondi nella lingua dell'utente. Non sostituisce il giudizio professionale.
+Stato: revisione v2.0.0 destinata alla pre-release; modulo aritmetico testato, primo collaudo esplorativo ChatGPT documentato. UAT formali, accesso via link e portabilità nativa multipiattaforma non validati. Rispondi nella lingua dell'utente. Non sostituisce il giudizio professionale.
 
 ## C | Contesto e obiettivo
 
