@@ -1,0 +1,79 @@
+name: Pubblica Analisi scostamenti v2.0.0
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/analisi-scostamenti-release.yml'
+permissions:
+  contents: write
+concurrency:
+  group: analisi-scostamenti-release-v2
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verifica e crea ZIP
+        working-directory: skills/analisi-scostamenti
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/build_package.py --out "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip"
+          python - <<'PY'
+          import hashlib, os, pathlib, zipfile
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          p = root / 'analisi-scostamenti-v2.0.0.zip'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              assert z.read('analisi-scostamenti/LICENSE') == pathlib.Path('../../LICENSE').read_bytes()
+              assert z.read('analisi-scostamenti/LICENSE-MIT.txt') == pathlib.Path('../../LICENSES/MIT.txt').read_bytes()
+              z.extractall(root / 'extracted')
+          print('SHA256', hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          cd "$RUNNER_TEMP/extracted/analisi-scostamenti"
+          python -m unittest discover -s tests -v
+          python scripts/build_package.py --out "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip" "$RUNNER_TEMP/rebuilt.zip"
+      - name: Pubblica senza sovrascrivere
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view analisi-scostamenti-v1.1.0 >/dev/null
+          if gh release view analisi-scostamenti-v2.0.0 >/dev/null 2>&1; then
+            echo "Release gia presente; nessuna sovrascrittura"; exit 1
+          fi
+          sha256sum "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip"
+          gh release create analisi-scostamenti-v2.0.0 "$RUNNER_TEMP/analisi-scostamenti-v2.0.0.zip" --target "$GITHUB_SHA" --title "Analisi scostamenti e performance v2.0.0" --prerelease --notes "GPL-3.0-only. 29 test aritmetici su Python 3.11/3.12/3.13 nella CI della PR #1; test e packaging ripetuti in release. AI-01 esplorativo su ChatGPT; 26 UAT formali, portabilita e revisione indipendente da completare. v1.1.0 storica preservata."
+      - name: Aggiorna catalogo dopo pubblicazione
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          url='https://github.com/finance-destination/finance-ai-toolkit/releases/'
+          p=Path('README.md')
+          s=p.read_text()
+          s=s.replace('| Sorgenti v2.0.0 candidate; nuova release da preparare |','| Pre-release v2.0.0; 29 test unitari CI; UAT aperti |')
+          s=s.replace('[v1.1.0 storico]('+url+'download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip)', '[v2.0.0]('+url+'download/analisi-scostamenti-v2.0.0/analisi-scostamenti-v2.0.0.zip) / [v1.1.0 storico]('+url+'download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip)')
+          s=s.replace('v2.0.0 candidata; 23 test unitari','v2.0.0 pre-release; 29 test unitari CI')
+          p.write_text(s)
+          p=Path('ROADMAP.md')
+          s=p.read_text().replace('revisione v2.0.0 candidata','pre-release v2.0.0')
+          s=s.replace('\n\n**Situazione corrente:**','\n| 2 gennaio 2027 | [Analisi scostamenti e performance v2.0.0]('+url+'tag/analisi-scostamenti-v2.0.0); upgrade della skill esistente, 29 test unitari CI, UAT aperti | 5 | 23 | 17,9% |\n\n**Situazione corrente:**')
+          p.write_text(s)
+          p=Path('CHANGELOG.md')
+          s=p.read_text().replace('v2.0.0 | revisione candidata','v2.0.0 | 2 gennaio 2027').replace('Nessuna nuova release pubblicata; v1.1.0 e precedenti restano archiviate.','[Pre-release v2.0.0]('+url+'tag/analisi-scostamenti-v2.0.0) pubblicata; v1.1.0 e precedenti restano archiviate.')
+          s=s.replace('\n## v1.1.0 |','\n- CI PR #1: 29 test distinti, 348 esecuzioni superate in due workflow su tre versioni Python, packaging riproducibile. Merge 8e885a4874c22179c9219ec78c79f896b1402aa5. Test e packaging ripetuti dal workflow di rilascio. [Review](skills/analisi-scostamenti/references/review-v2.md).\n\n## v1.1.0 |',1)
+          p.write_text(s)
+          p=Path('skills/analisi-scostamenti/README.md')
+          s=p.read_text().replace('destinata alla distribuzione in pre-release GPL-3.0-only','pubblicata in pre-release GPL-3.0-only').replace(' (disponibile dopo il completamento del workflow di pubblicazione)','')
+          s=s.replace('## Licenza e versioni','## Licenza e versioni\n\n[Scarica ZIP v2.0.0]('+url+'download/analisi-scostamenti-v2.0.0/analisi-scostamenti-v2.0.0.zip).')
+          p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md ROADMAP.md CHANGELOG.md skills/analisi-scostamenti/README.md
+          git commit -m "Documenta pre-release Analisi scostamenti v2.0.0"
+          git push origin HEAD:main
