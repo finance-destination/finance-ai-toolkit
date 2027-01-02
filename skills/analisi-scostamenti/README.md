@@ -1,6 +1,6 @@
 # Analisi scostamenti e performance v2.0.0
 
-Skill Finance Destination per CFO, controller, commercialisti e consulenti. Revisione candidata destinata a sostituire la v1.1.0; sorgenti aggiornate, nessuna nuova release pubblicata. Il modulo matematico opzionale ha 23 test unitari sintetici superati nella build originaria; 6 ulteriori test di regressione aggiunti nella revisione CI. Installazione personale ChatGPT verificata in un singolo ambiente; primo collaudo esplorativo AI documentato, UAT formale e revisione indipendente ancora da completare.
+Skill Finance Destination per CFO, controller, commercialisti e consulenti. Revisione v2.0.0 integrata in main tramite PR #1, destinata alla distribuzione in pre-release GPL-3.0-only. Il modulo matematico opzionale ha 29 test unitari sintetici superati su Python 3.11, 3.12 e 3.13, da sorgenti e ZIP estratto. Installazione personale ChatGPT verificata in un singolo ambiente; primo collaudo esplorativo AI documentato, UAT formale e revisione indipendente ancora da completare.
 
 [Istruzioni CRAFT](SKILL.md) | [Metodi e formule](references/metodi.md) | [Caso dimostrativo](references/caso-applicativo.md) | [Protocollo UAT](references/casi-test.md) | [Collaudo AI-01 RCS](references/collaudo-ai-01-rcs-2026.md) | [Modulo Python](scripts/variance_core.py) | [Test automatici](tests/test_variance_core.py)
 
@@ -26,7 +26,7 @@ Esempio: "Analizza Actual novembre 2026 vs novembre 2025 e Budget, YTD vs PY YTD
 
 ## Test locali (opzionali)
 
-[Workflow CI dedicato](../../.github/workflows/analisi-scostamenti-ci.yml): Python 3.11, 3.12 e 3.13, test da sorgenti e ZIP estratto, ricostruzione e protezione da sovrascrittura. Verificare l'esito delle esecuzioni GitHub prima del rilascio. [Revisione tecnica e metodologica](references/review-v2.md).
+[Workflow CI dedicato](../../.github/workflows/analisi-scostamenti-ci.yml): Python 3.11, 3.12 e 3.13, test da sorgenti e ZIP estratto, ricostruzione e protezione da sovrascrittura. [CI Pull Request](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/53316034333) e [CI Push](https://github.com/finance-destination/finance-ai-toolkit/actions/runs/53316027625) superate sulla revisione tecnica ad2bcfd. [Revisione tecnica e metodologica](references/review-v2.md).
 
 Dalla directory della skill, Python 3.11+ (standard library):
 
@@ -48,6 +48,8 @@ Lo script raccoglie i sorgenti, gli esempi, i test e gli avvisi di licenza, cont
 
 ## Licenza e versioni
 
+[Pagina pre-release v2.0.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v2.0.0) (disponibile dopo il completamento del workflow di pubblicazione). [Verifica tecnica CI](references/review-v2.md).
+
 GPL-3.0-only per la revisione originale; concessioni MIT storiche preservate. [Politica licenze](../../LICENSING.md) | [Changelog](../../CHANGELOG.md). La nuova versione non deve sovrascrivere la release v1.1.0.
 
-Archivio storico: [ZIP v1.1.0 (non v2.0.0)](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | [Pre-release v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v1.1.0). La v2.0.0 necessita ancora di revisione indipendente, completamento UAT, nuovo pacchetto di release e verifica di accesso/portabilità su altre piattaforme.
+Archivio storico: [ZIP v1.1.0 (non v2.0.0)](https://github.com/finance-destination/finance-ai-toolkit/releases/download/analisi-scostamenti-v1.1.0/analisi-scostamenti-v1.1.0.zip) | [Pre-release v1.1.0](https://github.com/finance-destination/finance-ai-toolkit/releases/tag/analisi-scostamenti-v1.1.0). La v2.0.0 necessita ancora di revisione indipendente, completamento UAT, verifica del download pubblico e verifica di accesso/portabilità su altre piattaforme.
