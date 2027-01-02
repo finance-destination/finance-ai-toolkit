@@ -14,6 +14,7 @@ ROOT = SKILL.parents[1]
 FILES = (
     "README.md", "SKILL.md", "references/metodi.md", "references/casi-test.md",
     "references/caso-applicativo.md", "references/collaudo-ai-01-rcs-2026.md",
+    "references/review-v2.md",
     "scripts/variance_core.py",
     "scripts/build_package.py", "tests/test_variance_core.py",
 )
@@ -36,6 +37,7 @@ def make_package(out):
     # Links adjusted only inside packaged README, not repository source.
     entries["README.md"] = (entries["README.md"].decode("utf-8")
                              .replace("../../LICENSING.md", "LICENSING.md")
+                             .replace("../../.github/workflows/analisi-scostamenti-ci.yml", "https://github.com/finance-destination/finance-ai-toolkit/actions/workflows/analisi-scostamenti-ci.yml")
                              .replace("../../CHANGELOG.md", "https://github.com/finance-destination/finance-ai-toolkit/blob/main/CHANGELOG.md")
                              .encode("utf-8"))
     entries["LICENSING.md"] = entries["LICENSING.md"].replace(b"LICENSES/MIT.txt", b"LICENSE-MIT.txt")
