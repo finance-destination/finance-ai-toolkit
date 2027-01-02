@@ -7,7 +7,7 @@ Piano editoriale indicativo, senza date vincolanti. Portafoglio: 28 risorse, di 
 | 1 | Tesoreria, Working Capital & Financial Risk | Riconciliatore AFC (pubblicato); Working Capital Advisor; Gestione Rischio Cambi | 2 |
 | 2 | Credit Management & Counterparty Risk | Credit Due Diligence; Export Risk Screening Clienti | 2 |
 | 3 | Corporate Finance, M&A & Strategia | Valutazione d'Azienda PMI; Due Diligence Acquisizioni M&A; Business Model Canvas | 3 |
-| 4 | Controlling & Performance Management | Advisor Controller Industriale; Dashboard Finanziaria; Analisi scostamenti Budget vs Actual | 2 |
+| 4 | Controlling & Performance Management | Advisor Controller Industriale; Dashboard Finanziaria; Analisi scostamenti e performance (revisione v2.0.0 candidata) | 2 |
 | 5 | Business Intelligence, ERP & Data Analytics | Consulente Excel; Assistente Dynamics 365 Business Central; Consulente Interattivo Power BI (DAX); BI UX Optimizer | 4 |
 | 6 | Management Reporting & Data Communication | Consulente Data Storytelling; Presentazioni IBCS | 2 |
 | 7 | Governance, Processi & Compliance | Procedure Aziendali (SOP); Contract Review; Privacy Expert GDPR; BPMN Process Studio | 2 |

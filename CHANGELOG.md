@@ -1,5 +1,12 @@
 # Changelog Finance Destination
 
+## Analisi scostamenti e performance v2.0.0 | revisione candidata
+
+- Nuova specifica CRAFT, con workflow di verifica e decision review per CFO, controller e commercialisti; scenari e periodi indipendenti (incl. YTD, TTM, rolling, FY/EAC, PY, revisioni di forecast, target e standard).
+- Regole esplicite per natura delle metriche, confrontabilità dei periodi, basi zero/negative, punti percentuali, materialità, budget flessibile, PVM, FX e residui; fatti separati dalle ipotesi e azioni condizionate alle evidenze.
+- Riferimenti, dataset sintetico multibenchmark, 23 test unitari del modulo Python opzionale passati localmente (Python 3.12) e 26 casi UAT specificati, ancora da eseguire sulle piattaforme.
+- Nessuna nuova release pubblicata; v1.1.0 e precedenti restano archiviate. Validazione metodologica indipendente, accesso via link, installazione nativa e affidabilità dei modelli da verificare. GPL-3.0-only.
+
 ## v1.1.0 | 31 dicembre 2026
 
 Migrazione di licenza, non aggiornamento funzionale. Nuove revisioni originali GPL-3.0-only; concessioni MIT storiche preservate. Branding escluso dalla nuova concessione nei limiti dei diritti detenuti. [Politica licenze](LICENSING.md).
